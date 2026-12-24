@@ -30,6 +30,7 @@ jobs:
           wc -l build/ontology/registry.jsonl
           python -m ontology.audit_coverage ontology/anatomy.json ontology/seeds/imaging_candidates.json build/ontology/reconciliation.json build/ontology/coverage.json
           python -m ontology.propose_anatomy build/ontology/reconciliation.json build/ontology/anatomy-proposals.json
+          python -m ontology.propose_modalities ontology/anatomy.json build/ontology/anatomy-proposals.json build/ontology/modality-proposals.json
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
