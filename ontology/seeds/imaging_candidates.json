@@ -2581,5 +2581,894 @@
     "ontology_id": null,
     "review_status": "pending",
     "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Anaplastic ependymoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Myxopapillary ependymoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Subependymoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Ganglioglioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Dysembryoplastic neuroepithelial tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Pleomorphic xanthoastrocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Pineoblastoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Pineocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Germinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Atypical teratoid rhabdoid tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Choroid plexus carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Neurofibroma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral toxoplasmosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cryptococcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Tuberculoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Herpes simplex encephalitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Japanese encephalitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Acute disseminated encephalomyelitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Neuromyelitis optica spectrum disorder",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "MOG antibody associated disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Posterior reversible encephalopathy syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Wernicke encephalopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Hypoxic ischemic encephalopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Leigh syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Alexander disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Canavan disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Krabbe disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Metachromatic leukodystrophy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "X-linked adrenoleukodystrophy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Progressive supranuclear palsy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Multiple system atrophy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Corticobasal degeneration",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Frontotemporal lobar degeneration",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Normal pressure hydrocephalus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Colloid cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Arachnoid cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Porencephaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Schizencephaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Lissencephaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Polymicrogyria",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Periventricular nodular heterotopia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Holoprosencephaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Sturge-Weber syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral amyloid angiopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Reversible cerebral vasoconstriction syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Lacunar infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral microbleeds",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Chronic subdural hematoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral edema",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Streptococcus pneumoniae pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Legionella pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Mycoplasma pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Klebsiella pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Staphylococcus aureus pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Aspiration pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Necrotizing pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Lung abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "COVID-19 pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Influenza pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Respiratory syncytial virus pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Miliary tuberculosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Nontuberculous mycobacterial pulmonary disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary cryptococcosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary mucormycosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Allergic bronchopulmonary aspergillosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Chronic pulmonary aspergillosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Cystic fibrosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Bronchiolitis obliterans",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Respiratory bronchiolitis interstitial lung disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Desquamative interstitial pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Nonspecific interstitial pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Lymphocytic interstitial pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Acute interstitial pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Coal workers pneumoconiosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Berylliosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary hemosiderosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Diffuse alveolar hemorrhage",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Acute respiratory distress syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary contusion",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary sequestration",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Congenital pulmonary airway malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Bronchogenic carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Large cell lung carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary adenosquamous carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary sarcomatoid carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Adenocarcinoma in situ of lung",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Minimally invasive lung adenocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary metastases",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Rounded atelectasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Lobar atelectasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Chronic thromboembolic pulmonary hypertension",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Clear cell renal cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Papillary renal cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Chromophobe renal cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Renal oncocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Renal angiomyolipoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Renal abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Xanthogranulomatous pyelonephritis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Emphysematous pyelonephritis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Medullary sponge kidney",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Horseshoe kidney",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Multicystic dysplastic kidney",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "kidneys",
+    "name": "Renal papillary necrosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Fibrolamellar hepatocellular carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatoblastoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic angiosarcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic epithelioid hemangioendothelioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic metastasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Budd-Chiari syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic echinococcosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic adenoma inflammatory subtype",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Hepatic iron overload",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Alcohol associated hepatitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "liver",
+    "name": "Metabolic dysfunction associated steatohepatitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Arrhythmogenic right ventricular cardiomyopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Left ventricular noncompaction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Takotsubo syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Endomyocardial fibrosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Chagas cardiomyopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Myocardial lipoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Cardiac rhabdomyoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Cardiac fibroma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Cardiac myxoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_myocardium",
+    "name": "Left ventricular aneurysm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
   }
 ]
