@@ -1,0 +1,35 @@
+name: Build disease ontology snapshot
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths:
+      - '.github/workflows/ontology-build.yml'
+      - 'ontology/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch public MONDO snapshot
+        run: |
+          mkdir -p build/ontology
+          curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/mondo.obo -o build/ontology/mondo.obo
+          sha256sum build/ontology/mondo.obo > build/ontology/source.sha256
+          grep -m 1 '^data-version:' build/ontology/mondo.obo > build/ontology/source-version.txt
+      - name: Import and reconcile
+        run: |
+          python -m ontology.populate build/ontology/mondo.obo build/ontology/registry.jsonl --sha256 "$(cut -d ' ' -f 1 build/ontology/source.sha256)" --release "$(cat build/ontology/source-version.txt)"
+          python -m ontology.reconcile_seeds ontology/seeds/imaging_candidates.json build/ontology/registry.jsonl build/ontology/reconciliation.json
+          wc -l build/ontology/registry.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mondo-registry
+          path: build/ontology/
+          retention-days: 30
