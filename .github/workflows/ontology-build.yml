@@ -38,6 +38,7 @@ jobs:
           python -m ontology.propose_anatomy build/ontology/reconciliation.json build/ontology/anatomy-proposals.json
           python -m ontology.propose_modalities ontology/anatomy.json build/ontology/anatomy-proposals.json build/ontology/modality-proposals.json
           python -m ontology.propagate_anatomy build/ontology/registry.jsonl build/ontology/anatomy-proposals.json build/ontology/anatomy-ledger.jsonl
+          python -m ontology.merge_anatomy_evidence build/ontology/anatomy-ledger.jsonl build/ontology/direct-region-mappings.json ontology/anatomy.json build/ontology/merged-anatomy.jsonl build/ontology/anatomy-audit.json
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
