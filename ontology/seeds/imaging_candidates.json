@@ -1293,5 +1293,768 @@
     "ontology_id": null,
     "review_status": "pending",
     "training_enabled": false
+  },
+  {
+    "region": "brainstem",
+    "name": "Pontine glioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brainstem",
+    "name": "Central pontine myelinolysis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brainstem",
+    "name": "Brainstem infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cerebellum",
+    "name": "Cerebellar infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cerebellum",
+    "name": "Cerebellar hemorrhage",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cerebellum",
+    "name": "Hemangioblastoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pituitary",
+    "name": "Prolactinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pituitary",
+    "name": "Pituitary macroadenoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pituitary",
+    "name": "Rathke cleft cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pituitary",
+    "name": "Pituitary apoplexy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spinal_cord",
+    "name": "Syringomyelia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spinal_cord",
+    "name": "Transverse myelitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spinal_cord",
+    "name": "Spinal cord infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spinal_cord",
+    "name": "Intramedullary ependymoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "orbit",
+    "name": "Orbital cellulitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "orbit",
+    "name": "Orbital lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "orbit",
+    "name": "Optic nerve sheath meningioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "optic_nerve",
+    "name": "Optic neuritis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "optic_nerve",
+    "name": "Optic glioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "optic_nerve",
+    "name": "Optic nerve hypoplasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cornea_lens",
+    "name": "Keratoconus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cornea_lens",
+    "name": "Cataract",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cornea_lens",
+    "name": "Corneal ulcer",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "inner_ear_temporal_bone",
+    "name": "Vestibular schwannoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "inner_ear_temporal_bone",
+    "name": "Otosclerosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "inner_ear_temporal_bone",
+    "name": "Labyrinthitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "external_middle_ear",
+    "name": "Cholesteatoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "external_middle_ear",
+    "name": "Otitis media",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "external_middle_ear",
+    "name": "Mastoiditis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "salivary_glands",
+    "name": "Pleomorphic adenoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "salivary_glands",
+    "name": "Warthin tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "salivary_glands",
+    "name": "Sialolithiasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "salivary_glands",
+    "name": "Sialadenitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pharynx_larynx",
+    "name": "Nasopharyngeal carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pharynx_larynx",
+    "name": "Laryngeal squamous cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pharynx_larynx",
+    "name": "Retropharyngeal abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "parathyroid",
+    "name": "Parathyroid adenoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "parathyroid",
+    "name": "Parathyroid carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trachea_bronchi",
+    "name": "Tracheal stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trachea_bronchi",
+    "name": "Tracheobronchomalacia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trachea_bronchi",
+    "name": "Endobronchial carcinoid",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pleura",
+    "name": "Pleural plaque",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pleura",
+    "name": "Pleural fibroma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pleura",
+    "name": "Chylothorax",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "mediastinum",
+    "name": "Thymoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "mediastinum",
+    "name": "Thymic carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "mediastinum",
+    "name": "Mediastinal germ cell tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "mediastinum",
+    "name": "Bronchogenic cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "diaphragm",
+    "name": "Congenital diaphragmatic hernia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "diaphragm",
+    "name": "Diaphragmatic eventration",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_valves",
+    "name": "Aortic stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_valves",
+    "name": "Mitral stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_valves",
+    "name": "Mitral regurgitation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "heart_valves",
+    "name": "Tricuspid regurgitation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "coronary_arteries",
+    "name": "Coronary atherosclerosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "coronary_arteries",
+    "name": "Coronary artery aneurysm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "coronary_arteries",
+    "name": "Anomalous coronary artery",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pericardium",
+    "name": "Pericardial effusion",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pericardium",
+    "name": "Constrictive pericarditis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pericardium",
+    "name": "Pericardial cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_arteries",
+    "name": "Peripheral artery disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_arteries",
+    "name": "Popliteal artery aneurysm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_arteries",
+    "name": "Arterial thrombosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "veins",
+    "name": "Deep vein thrombosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "veins",
+    "name": "May-Thurner syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "veins",
+    "name": "Portal vein thrombosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pulmonary_vessels",
+    "name": "Pulmonary arterial hypertension",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pulmonary_vessels",
+    "name": "Pulmonary arteriovenous malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "esophagus",
+    "name": "Achalasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "esophagus",
+    "name": "Esophageal carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "esophagus",
+    "name": "Esophageal varices",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "esophagus",
+    "name": "Zenker diverticulum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "stomach",
+    "name": "Gastric adenocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "stomach",
+    "name": "Gastric ulcer",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "stomach",
+    "name": "Gastric gastrointestinal stromal tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "duodenum",
+    "name": "Duodenal ulcer",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "duodenum",
+    "name": "Duodenal adenocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "duodenum",
+    "name": "Duodenal atresia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "small_intestine",
+    "name": "Small bowel obstruction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "small_intestine",
+    "name": "Intussusception",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "small_intestine",
+    "name": "Small bowel lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "small_intestine",
+    "name": "Meckel diverticulum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "rectum_anus",
+    "name": "Rectal adenocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "rectum_anus",
+    "name": "Anal squamous cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "rectum_anus",
+    "name": "Perianal fistula",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "appendix",
+    "name": "Acute appendicitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "appendix",
+    "name": "Appendiceal mucinous neoplasm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bile_ducts",
+    "name": "Choledocholithiasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bile_ducts",
+    "name": "Primary sclerosing cholangitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bile_ducts",
+    "name": "Extrahepatic cholangiocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peritoneum_mesentery",
+    "name": "Peritoneal carcinomatosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peritoneum_mesentery",
+    "name": "Mesenteric ischemia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peritoneum_mesentery",
+    "name": "Mesenteric cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "ureters",
+    "name": "Ureteral calculus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "ureters",
+    "name": "Ureteral urothelial carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "urethra",
+    "name": "Urethral stricture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "urethra",
+    "name": "Urethral diverticulum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervix",
+    "name": "Cervical squamous cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervix",
+    "name": "Cervical adenocarcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fallopian_tubes",
+    "name": "Hydrosalpinx",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fallopian_tubes",
+    "name": "Pyosalpinx",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fallopian_tubes",
+    "name": "Tubal ectopic pregnancy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "placenta",
+    "name": "Placenta previa",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "placenta",
+    "name": "Placenta accreta spectrum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "placenta",
+    "name": "Placental abruption",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fetal_anatomy",
+    "name": "Anencephaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fetal_anatomy",
+    "name": "Omphalocele",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fetal_anatomy",
+    "name": "Gastroschisis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "fetal_anatomy",
+    "name": "Fetal ventriculomegaly",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
   }
 ]
