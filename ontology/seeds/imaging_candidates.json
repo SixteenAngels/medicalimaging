@@ -2056,5 +2056,530 @@
     "ontology_id": null,
     "review_status": "pending",
     "training_enabled": false
+  },
+  {
+    "region": "cerebral_vessels",
+    "name": "Intracranial aneurysm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cerebral_vessels",
+    "name": "Moyamoya disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cerebral_vessels",
+    "name": "Cerebral vasculitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cranial_nerves",
+    "name": "Trigeminal schwannoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cranial_nerves",
+    "name": "Facial nerve schwannoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "meninges",
+    "name": "Bacterial meningitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "meninges",
+    "name": "Leptomeningeal metastasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "meninges",
+    "name": "Hypertrophic pachymeningitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_nerves",
+    "name": "Peripheral nerve sheath tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_nerves",
+    "name": "Carpal tunnel syndrome",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "peripheral_nerves",
+    "name": "Ulnar neuropathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "maxillofacial",
+    "name": "Mandibular fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "maxillofacial",
+    "name": "Zygomatic fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "maxillofacial",
+    "name": "Fibrous dysplasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "penis",
+    "name": "Penile squamous cell carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "penis",
+    "name": "Peyronie disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thoracic_spine",
+    "name": "Thoracic disc herniation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thoracic_spine",
+    "name": "Vertebral compression fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thoracic_spine",
+    "name": "Thoracic spinal stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "sacrum_coccyx",
+    "name": "Sacral chordoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "sacrum_coccyx",
+    "name": "Sacral insufficiency fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "shoulder_clavicle",
+    "name": "Rotator cuff tear",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "shoulder_clavicle",
+    "name": "Clavicle fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "shoulder_clavicle",
+    "name": "Shoulder dislocation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "upper_arm",
+    "name": "Humeral shaft fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "upper_arm",
+    "name": "Osteosarcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "elbow",
+    "name": "Radial head fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "elbow",
+    "name": "Olecranon fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "elbow",
+    "name": "Lateral epicondylitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "forearm",
+    "name": "Radius shaft fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "forearm",
+    "name": "Ulna shaft fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "wrist_hand",
+    "name": "Scaphoid fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "wrist_hand",
+    "name": "Distal radius fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "wrist_hand",
+    "name": "Rheumatoid arthritis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pelvis_hip",
+    "name": "Femoral neck fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pelvis_hip",
+    "name": "Avascular necrosis of femoral head",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "pelvis_hip",
+    "name": "Hip dysplasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thigh_femur",
+    "name": "Femoral shaft fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thigh_femur",
+    "name": "Ewing sarcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tibia_fibula",
+    "name": "Tibial plateau fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tibia_fibula",
+    "name": "Tibial stress fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tibia_fibula",
+    "name": "Fibular fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "skeletal_muscles",
+    "name": "Pyomyositis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "skeletal_muscles",
+    "name": "Inflammatory myopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "skeletal_muscles",
+    "name": "Muscular dystrophy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tendons_ligaments",
+    "name": "Tendinopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tendons_ligaments",
+    "name": "Tenosynovitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "tendons_ligaments",
+    "name": "Ligament rupture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "soft_tissues",
+    "name": "Lipoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "soft_tissues",
+    "name": "Liposarcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "soft_tissues",
+    "name": "Synovial sarcoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "soft_tissues",
+    "name": "Soft tissue abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "hair_nails",
+    "name": "Alopecia areata",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "hair_nails",
+    "name": "Onychomycosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "hair_nails",
+    "name": "Nail psoriasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "blood_cells",
+    "name": "Sickle cell disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "blood_cells",
+    "name": "Malaria",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "blood_cells",
+    "name": "Hereditary spherocytosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thymus",
+    "name": "Thymic hyperplasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "thymus",
+    "name": "Thymic cyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "multisystem",
+    "name": "Systemic lupus erythematosus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "multisystem",
+    "name": "Systemic sclerosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "multisystem",
+    "name": "Sarcoidosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "whole_body_oncology",
+    "name": "Metastatic carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "whole_body_oncology",
+    "name": "Metastatic melanoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "whole_body_oncology",
+    "name": "Metastatic neuroendocrine tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trauma",
+    "name": "Polytrauma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trauma",
+    "name": "Blunt abdominal injury",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "trauma",
+    "name": "Penetrating thoracic injury",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "genetic_syndromes",
+    "name": "Neurofibromatosis type 1",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "genetic_syndromes",
+    "name": "Tuberous sclerosis complex",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "genetic_syndromes",
+    "name": "Von Hippel-Lindau disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "treatment_complications",
+    "name": "Radiation necrosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "treatment_complications",
+    "name": "Radiation pneumonitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "treatment_complications",
+    "name": "Postoperative abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
   }
 ]
