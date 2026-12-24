@@ -595,5 +595,193 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "isles",
+    "region": "brain",
+    "modality": "MRI",
+    "source_url": "https://www.isles-challenge.org/",
+    "labels": [
+      "ischemic stroke"
+    ],
+    "labels_complete": false,
+    "task": "segmentation",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "brats",
+    "region": "brain",
+    "modality": "MRI",
+    "source_url": "https://www.med.upenn.edu/cbica/brats/",
+    "labels": [
+      "glioma"
+    ],
+    "labels_complete": false,
+    "task": "segmentation",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "lidc_idri",
+    "region": "lungs",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "labels": [
+      "pulmonary nodule"
+    ],
+    "labels_complete": false,
+    "task": "detection",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "lits",
+    "region": "liver",
+    "modality": "CT",
+    "source_url": "https://competitions.codalab.org/competitions/17094",
+    "labels": [
+      "liver tumor"
+    ],
+    "labels_complete": false,
+    "task": "segmentation",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "kits23",
+    "region": "kidneys",
+    "modality": "CT",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "labels": [
+      "kidney tumor",
+      "kidney cyst"
+    ],
+    "labels_complete": false,
+    "task": "segmentation",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "ddti",
+    "region": "thyroid",
+    "modality": "ultrasound",
+    "source_url": "https://doi.org/10.1007/s10916-015-0232-3",
+    "labels": [
+      "thyroid nodule"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "panda",
+    "region": "prostate",
+    "modality": "histopathology",
+    "source_url": "https://www.kaggle.com/c/prostate-cancer-grade-assessment",
+    "labels": [
+      "ISUP grade 0",
+      "ISUP grade 1",
+      "ISUP grade 2",
+      "ISUP grade 3",
+      "ISUP grade 4",
+      "ISUP grade 5"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "nct_crc",
+    "region": "colon",
+    "modality": "histopathology",
+    "source_url": "https://doi.org/10.5281/zenodo.1214456",
+    "labels": [
+      "colorectal adenocarcinoma"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "shenzhen_tb",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://lhncbc.nlm.nih.gov/LHC-publications/pubs/TuberculosisChestXrayImageDataSets.html",
+    "labels": [
+      "tuberculosis",
+      "normal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "montgomery_tb",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://lhncbc.nlm.nih.gov/LHC-publications/pubs/TuberculosisChestXrayImageDataSets.html",
+    "labels": [
+      "tuberculosis",
+      "normal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
