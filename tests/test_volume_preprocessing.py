@@ -15,3 +15,15 @@ class VolumeTests(unittest.TestCase):
         self.assertEqual(set(np.unique(out)),{0,2})
     def test_normalization(self):
         np.testing.assert_allclose(normalize([-100,0,100],-50,50),[0,.5,1])
+
+    def test_surface_distance(self):
+        from training.surface_metrics import evaluate
+        a=np.zeros((5,5,5),dtype=np.uint8)
+        b=a.copy()
+        a[1,2,2]=1
+        b[2,2,2]=1
+        result=evaluate(a,b,(2,1,1),1)
+        self.assertEqual(result["hd95_mm"],2)
+        self.assertEqual(result["surface_dice"],0)
+        self.assertEqual(evaluate(a,a,(2,1,1))["surface_dice"],1)
+        self.assertIsNone(evaluate(a,np.zeros_like(a),(2,1,1))["hd95_mm"])
