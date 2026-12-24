@@ -28,6 +28,7 @@ jobs:
           python -m ontology.populate build/ontology/mondo.obo build/ontology/registry.jsonl --sha256 "$(cut -d ' ' -f 1 build/ontology/source.sha256)" --release "$(cat build/ontology/source-version.txt)"
           python -m ontology.reconcile_seeds ontology/seeds/imaging_candidates.json build/ontology/registry.jsonl build/ontology/reconciliation.json
           wc -l build/ontology/registry.jsonl
+          python -m ontology.audit_coverage ontology/anatomy.json ontology/seeds/imaging_candidates.json build/ontology/reconciliation.json build/ontology/coverage.json
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
