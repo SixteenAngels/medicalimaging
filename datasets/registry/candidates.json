@@ -1061,5 +1061,279 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "hnseg",
+    "region": "pharynx_larynx",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/",
+    "labels": [
+      "head and neck cancer"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "hn_tcia",
+    "region": "lymph_nodes",
+    "modality": "PET/CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/",
+    "labels": [
+      "nodal tumour involvement"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "pancreas_msd",
+    "region": "pancreas",
+    "modality": "CT",
+    "source_url": "http://medicaldecathlon.com/",
+    "labels": [
+      "pancreatic tumour"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "colon_msd",
+    "region": "colon",
+    "modality": "CT",
+    "source_url": "http://medicaldecathlon.com/",
+    "labels": [
+      "colon tumour"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "hepatic_vessel_msd",
+    "region": "liver",
+    "modality": "CT",
+    "source_url": "http://medicaldecathlon.com/",
+    "labels": [
+      "liver tumour"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "hepatic_tcia",
+    "region": "liver",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hcc-tace-seg/",
+    "labels": [
+      "hepatocellular carcinoma"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "duke_breast_mri",
+    "region": "breast",
+    "modality": "MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/",
+    "labels": [
+      "breast cancer"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "cervix_tcia",
+    "region": "cervix",
+    "modality": "MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cervical-cancer/",
+    "labels": [
+      "cervical cancer"
+    ],
+    "task": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "bladder_tcia",
+    "region": "bladder",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-blca/",
+    "labels": [
+      "bladder carcinoma"
+    ],
+    "task": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "ovary_tcia",
+    "region": "ovaries",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-ov/",
+    "labels": [
+      "ovarian cancer"
+    ],
+    "task": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "uterus_tcia",
+    "region": "uterus",
+    "modality": "CT/MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-ucec/",
+    "labels": [
+      "endometrial carcinoma"
+    ],
+    "task": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "graz_wrist",
+    "region": "wrist_hand",
+    "modality": "X-ray",
+    "source_url": "https://doi.org/10.1038/s41597-022-01328-z",
+    "labels": [
+      "wrist fracture"
+    ],
+    "task": "detection",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "vindr_spine",
+    "region": "lumbar_spine",
+    "modality": "X-ray",
+    "source_url": "https://physionet.org/content/vindr-spinexr/",
+    "labels": [
+      "spondylolisthesis",
+      "disc space narrowing",
+      "osteophytes"
+    ],
+    "task": "detection",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "kvasir_capsule",
+    "region": "small_intestine",
+    "modality": "capsule endoscopy",
+    "source_url": "https://datasets.simula.no/kvasir-capsule/",
+    "labels": [
+      "angiectasia",
+      "erosion",
+      "ulcer"
+    ],
+    "task": "single_label",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "dfuc",
+    "region": "foot_toes",
+    "modality": "clinical photography",
+    "source_url": "https://dfu-challenge.github.io/",
+    "labels": [
+      "diabetic foot ulcer"
+    ],
+    "task": "detection",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
