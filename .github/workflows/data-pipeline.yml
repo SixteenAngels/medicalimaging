@@ -14,3 +14,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m unittest discover -s tests -p test_data_pipeline.py -v
+      - run: python -m datasets.audit_coverage ontology/anatomy.json datasets/registry/candidates.json dataset-coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dataset-coverage
+          path: dataset-coverage.json
