@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "groups": {
+    "neurology": [
+      "brain",
+      "cerebral_vessels",
+      "cerebellum",
+      "brainstem",
+      "pituitary",
+      "cranial_nerves",
+      "meninges",
+      "spinal_cord",
+      "peripheral_nerves"
+    ],
+    "head_neck": [
+      "retina",
+      "optic_nerve",
+      "cornea_lens",
+      "orbit",
+      "external_middle_ear",
+      "inner_ear_temporal_bone",
+      "nose_sinuses",
+      "oral_dental",
+      "maxillofacial",
+      "salivary_glands",
+      "pharynx_larynx",
+      "thyroid",
+      "parathyroid"
+    ],
+    "respiratory": [
+      "lungs",
+      "trachea_bronchi",
+      "pleura",
+      "mediastinum",
+      "diaphragm"
+    ],
+    "cardiovascular": [
+      "heart_myocardium",
+      "heart_valves",
+      "coronary_arteries",
+      "pericardium",
+      "aorta",
+      "peripheral_arteries",
+      "veins",
+      "pulmonary_vessels"
+    ],
+    "digestive": [
+      "esophagus",
+      "stomach",
+      "duodenum",
+      "small_intestine",
+      "colon",
+      "rectum_anus",
+      "appendix",
+      "liver",
+      "gallbladder",
+      "bile_ducts",
+      "pancreas",
+      "peritoneum_mesentery"
+    ],
+    "urinary_endocrine": [
+      "kidneys",
+      "ureters",
+      "bladder",
+      "urethra",
+      "adrenal"
+    ],
+    "reproductive": [
+      "breast",
+      "prostate",
+      "testes_scrotum",
+      "penis",
+      "uterus",
+      "cervix",
+      "ovaries",
+      "fallopian_tubes",
+      "placenta",
+      "fetal_anatomy"
+    ],
+    "musculoskeletal": [
+      "cervical_spine",
+      "thoracic_spine",
+      "lumbar_spine",
+      "sacrum_coccyx",
+      "shoulder_clavicle",
+      "upper_arm",
+      "elbow",
+      "forearm",
+      "wrist_hand",
+      "pelvis_hip",
+      "thigh_femur",
+      "knee",
+      "tibia_fibula",
+      "ankle",
+      "foot_toes",
+      "skeletal_muscles",
+      "tendons_ligaments",
+      "soft_tissues"
+    ],
+    "immune": [
+      "skin",
+      "hair_nails",
+      "blood_cells",
+      "bone_marrow",
+      "lymph_nodes",
+      "spleen",
+      "thymus"
+    ],
+    "systemic": [
+      "multisystem",
+      "whole_body_oncology",
+      "trauma",
+      "genetic_syndromes",
+      "treatment_complications"
+    ]
+  },
+  "class_limit": null
+}
