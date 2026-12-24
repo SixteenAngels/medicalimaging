@@ -23,6 +23,11 @@ jobs:
           curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/mondo.obo -o build/ontology/mondo.obo
           sha256sum build/ontology/mondo.obo > build/ontology/source.sha256
           grep -m 1 '^data-version:' build/ontology/mondo.obo > build/ontology/source-version.txt
+      - name: Fetch UBERON anatomy snapshot
+        run: |
+          curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/uberon.obo -o build/ontology/uberon.obo
+          sha256sum build/ontology/uberon.obo > build/ontology/uberon.sha256
+          python -m ontology.extract_anatomical_relations build/ontology/mondo.obo build/ontology/uberon.obo build/ontology/explicit-anatomy.json
       - name: Import and reconcile
         run: |
           python -m ontology.populate build/ontology/mondo.obo build/ontology/registry.jsonl --sha256 "$(cut -d ' ' -f 1 build/ontology/source.sha256)" --release "$(cat build/ontology/source-version.txt)"
