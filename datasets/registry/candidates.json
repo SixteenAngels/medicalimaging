@@ -783,5 +783,283 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "eyepacs",
+    "region": "retina",
+    "modality": "fundus photography",
+    "source_url": "https://www.kaggle.com/c/diabetic-retinopathy-detection",
+    "labels": [
+      "diabetic retinopathy grades 0–4"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "refuge",
+    "region": "optic_nerve",
+    "modality": "fundus photography",
+    "source_url": "https://refuge.grand-challenge.org/",
+    "labels": [
+      "glaucoma"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "odir",
+    "region": "retina",
+    "modality": "fundus photography",
+    "source_url": "https://odir2019.grand-challenge.org/",
+    "labels": [
+      "diabetes",
+      "glaucoma",
+      "cataract",
+      "age-related macular degeneration",
+      "hypertension",
+      "myopia"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "adni",
+    "region": "brain",
+    "modality": "MRI",
+    "source_url": "https://adni.loni.usc.edu/",
+    "labels": [
+      "Alzheimer disease",
+      "mild cognitive impairment"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "ppmi",
+    "region": "brain",
+    "modality": "SPECT",
+    "source_url": "https://www.ppmi-info.org/",
+    "labels": [
+      "Parkinson disease"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "picai",
+    "region": "prostate",
+    "modality": "MRI",
+    "source_url": "https://pi-cai.grand-challenge.org/",
+    "labels": [
+      "clinically significant prostate cancer"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "prostatex",
+    "region": "prostate",
+    "modality": "MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/prostatex/",
+    "labels": [
+      "clinically significant prostate cancer"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "rsna_pe",
+    "region": "pulmonary_vessels",
+    "modality": "CT",
+    "source_url": "https://www.kaggle.com/c/rsna-str-pulmonary-embolism-detection",
+    "labels": [
+      "pulmonary embolism"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "rsna_cervical",
+    "region": "cervical_spine",
+    "modality": "CT",
+    "source_url": "https://www.kaggle.com/competitions/rsna-2022-cervical-spine-fracture-detection",
+    "labels": [
+      "cervical spine fracture"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "rsna_pneumonia",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://www.kaggle.com/c/rsna-pneumonia-detection-challenge",
+    "labels": [
+      "pneumonia-associated opacity"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "siim_pneumothorax",
+    "region": "pleura",
+    "modality": "X-ray",
+    "source_url": "https://www.kaggle.com/c/siim-acr-pneumothorax-segmentation",
+    "labels": [
+      "pneumothorax"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "derm7pt",
+    "region": "skin",
+    "modality": "dermoscopy",
+    "source_url": "https://derm.cs.sfu.ca/",
+    "labels": [
+      "melanoma",
+      "nevus",
+      "basal cell carcinoma"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "all_idb",
+    "region": "blood_cells",
+    "modality": "microscopy",
+    "source_url": "https://homes.di.unimi.it/scotti/all/",
+    "labels": [
+      "acute lymphoblastic leukemia"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "c_nmc",
+    "region": "blood_cells",
+    "modality": "microscopy",
+    "source_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+    "labels": [
+      "acute lymphoblastic leukemia"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "oai",
+    "region": "knee",
+    "modality": "MRI",
+    "source_url": "https://nda.nih.gov/oai/",
+    "labels": [
+      "knee osteoarthritis"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
