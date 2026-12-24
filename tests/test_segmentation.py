@@ -57,3 +57,13 @@ class SegmentationTests(unittest.TestCase):
             self.assertEqual(len(history),1)
             self.assertTrue((output/"best.pt").is_file())
             self.assertTrue((output/"history.json").is_file())
+
+    def test_transformer_unet(self):
+        from models.transformer_unet3d import TransformerUNet3D
+        model=TransformerUNet3D(1,3,width=4,heads=2,layers=1,max_tokens=8)
+        output=model(torch.randn(1,1,8,8,8))
+        self.assertEqual(output.shape,(1,3,8,8,8))
+        output.mean().backward()
+        self.assertTrue(any(p.grad is not None for p in model.transformer.parameters()))
+        with self.assertRaises(ValueError):
+            model(torch.randn(1,1,12,12,12))
