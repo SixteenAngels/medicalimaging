@@ -1,0 +1,215 @@
+[
+  {
+    "dataset_id": "rsna_ihd",
+    "region": "brain",
+    "modality": "CT",
+    "source_url": "https://imaging.rsna.org/",
+    "labels": [
+      "epidural",
+      "intraparenchymal",
+      "intraventricular",
+      "subarachnoid",
+      "subdural",
+      "any"
+    ],
+    "labels_complete": false,
+    "task": "multi_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "chexpert",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://stanfordmlgroup.github.io/competitions/chexpert/",
+    "labels": [
+      "atelectasis",
+      "cardiomegaly",
+      "consolidation",
+      "edema",
+      "pleural effusion",
+      "pneumonia",
+      "pneumothorax"
+    ],
+    "labels_complete": false,
+    "task": "multi_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "oct2017",
+    "region": "retina",
+    "modality": "OCT",
+    "source_url": "https://data.mendeley.com/datasets/rscbjbr9sj/3",
+    "labels": [
+      "CNV",
+      "DME",
+      "drusen",
+      "normal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "folders",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "acdc",
+    "region": "heart_myocardium",
+    "modality": "MRI",
+    "source_url": "https://www.creatis.insa-lyon.fr/Challenge/acdc/",
+    "labels": [
+      "normal",
+      "dilated cardiomyopathy",
+      "hypertrophic cardiomyopathy",
+      "myocardial infarction",
+      "right ventricular abnormality"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "metadata",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "kidney_ct",
+    "region": "kidneys",
+    "modality": "CT",
+    "source_url": "https://www.kaggle.com/datasets/nazmul0087/ct-kidney-dataset-normal-cyst-tumor-and-stone",
+    "labels": [
+      "normal",
+      "cyst",
+      "tumor",
+      "stone"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "folders",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "busi",
+    "region": "breast",
+    "modality": "ultrasound",
+    "source_url": "https://doi.org/10.1016/j.dib.2019.104863",
+    "labels": [
+      "normal",
+      "benign",
+      "malignant"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "folders",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "mrnet",
+    "region": "knee",
+    "modality": "MRI",
+    "source_url": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+    "labels": [
+      "abnormal",
+      "ACL tear",
+      "meniscal tear"
+    ],
+    "labels_complete": false,
+    "task": "multi_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "ham10000",
+    "region": "skin",
+    "modality": "dermoscopy",
+    "source_url": "https://doi.org/10.7910/DVN/DBW86T",
+    "labels": [
+      "akiec",
+      "bcc",
+      "bkl",
+      "df",
+      "mel",
+      "nv",
+      "vasc"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "mura",
+    "region": "wrist_hand",
+    "modality": "X-ray",
+    "source_url": "https://stanfordmlgroup.github.io/competitions/mura/",
+    "labels": [
+      "normal",
+      "abnormal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "fracatlas",
+    "region": "trauma",
+    "modality": "X-ray",
+    "source_url": "https://doi.org/10.6084/m9.figshare.22363012",
+    "labels": [
+      "fracture",
+      "no fracture"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "CSV",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  }
+]
