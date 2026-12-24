@@ -28,3 +28,32 @@ class SegmentationTests(unittest.TestCase):
         target=torch.full((1,2,2,2),-100,dtype=torch.long)
         with self.assertRaises(ValueError):
             segmentation_loss(logits,target)
+
+    def test_end_to_end_training(self):
+        import tempfile
+        import csv
+        import numpy as np
+        from pathlib import Path
+        from training.train_segmentation import train
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            rows=[]
+            for i,split in enumerate(("train","val","test")):
+                image=np.zeros((8,8,8),dtype=np.float32)
+                image[2:6,2:6,2:6]=1
+                mask=image.astype(np.int64)
+                np.save(root/f"image{i}.npy",image)
+                np.save(root/f"mask{i}.npy",mask)
+                rows.append(dict(image_path=f"image{i}.npy",mask_path=f"mask{i}.npy",patient_id=f"synthetic{i}",split=split))
+            manifest=root/"manifest.csv"
+            with manifest.open("w",newline="") as f:
+                writer=csv.DictWriter(f,fieldnames=list(rows[0]))
+                writer.writeheader()
+                writer.writerows(rows)
+            output=root/"trained"
+            history=train(dict(research_only=True,class_ids=["background","synthetic_cube"],
+                manifest=str(manifest),root=str(root),output=str(output),widths=[4,8],
+                epochs=1,patience=1,device="cpu"))
+            self.assertEqual(len(history),1)
+            self.assertTrue((output/"best.pt").is_file())
+            self.assertTrue((output/"history.json").is_file())
