@@ -691,5 +691,607 @@
     "ontology_id": null,
     "review_status": "pending",
     "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Pilocytic astrocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Diffuse midline glioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Central neurocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Choroid plexus papilloma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Craniopharyngioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Primary CNS lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral cavernous malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral arteriovenous malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Cerebral venous sinus thrombosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Subdural hematoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Epidural hematoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Diffuse axonal injury",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Progressive multifocal leukoencephalopathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Creutzfeldt-Jakob disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Wilson disease",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Chiari malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Dandy-Walker malformation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Agenesis of corpus callosum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Focal cortical dysplasia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "brain",
+    "name": "Mesial temporal sclerosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Aspergillosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pneumocystis pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary histoplasmosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Silicosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Asbestosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Hypersensitivity pneumonitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Cryptogenic organizing pneumonia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Lymphangioleiomyomatosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary Langerhans cell histiocytosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary alveolar proteinosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary hamartoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Pulmonary carcinoid tumor",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Malignant pleural mesothelioma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Empyema",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lungs",
+    "name": "Hemothorax",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervical_spine",
+    "name": "Cervical disc herniation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervical_spine",
+    "name": "Cervical spinal stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervical_spine",
+    "name": "Odontoid fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "cervical_spine",
+    "name": "Cervical spondylosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lumbar_spine",
+    "name": "Lumbar disc herniation",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lumbar_spine",
+    "name": "Lumbar spinal stenosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lumbar_spine",
+    "name": "Spondylolisthesis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lumbar_spine",
+    "name": "Spondylodiscitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "aorta",
+    "name": "Aortic aneurysm",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "aorta",
+    "name": "Aortic dissection",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "aorta",
+    "name": "Intramural aortic hematoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "gallbladder",
+    "name": "Cholelithiasis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "gallbladder",
+    "name": "Acute cholecystitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "gallbladder",
+    "name": "Gallbladder carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spleen",
+    "name": "Splenic infarction",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spleen",
+    "name": "Splenic abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "spleen",
+    "name": "Splenic rupture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "adrenal",
+    "name": "Adrenal adenoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "adrenal",
+    "name": "Pheochromocytoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "adrenal",
+    "name": "Adrenocortical carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "adrenal",
+    "name": "Adrenal hemorrhage",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "uterus",
+    "name": "Uterine leiomyoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "uterus",
+    "name": "Adenomyosis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "uterus",
+    "name": "Endometrial carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "testes_scrotum",
+    "name": "Testicular torsion",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "testes_scrotum",
+    "name": "Seminoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "testes_scrotum",
+    "name": "Epididymitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "testes_scrotum",
+    "name": "Hydrocele",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "ankle",
+    "name": "Achilles tendon rupture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "ankle",
+    "name": "Talar fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "ankle",
+    "name": "Ankle osteoarthritis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "foot_toes",
+    "name": "Hallux valgus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "foot_toes",
+    "name": "Charcot arthropathy",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "foot_toes",
+    "name": "Morton neuroma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "foot_toes",
+    "name": "Calcaneal fracture",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "oral_dental",
+    "name": "Dental caries",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "oral_dental",
+    "name": "Periapical abscess",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "oral_dental",
+    "name": "Odontogenic keratocyst",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "oral_dental",
+    "name": "Ameloblastoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "nose_sinuses",
+    "name": "Acute sinusitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "nose_sinuses",
+    "name": "Chronic rhinosinusitis",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "nose_sinuses",
+    "name": "Sinonasal inverted papilloma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bladder",
+    "name": "Urothelial carcinoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bladder",
+    "name": "Bladder calculus",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bladder",
+    "name": "Bladder diverticulum",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bone_marrow",
+    "name": "Multiple myeloma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bone_marrow",
+    "name": "Acute myeloid leukemia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "bone_marrow",
+    "name": "Acute lymphoblastic leukemia",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lymph_nodes",
+    "name": "Hodgkin lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lymph_nodes",
+    "name": "Diffuse large B-cell lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
+  },
+  {
+    "region": "lymph_nodes",
+    "name": "Follicular lymphoma",
+    "ontology_id": null,
+    "review_status": "pending",
+    "training_enabled": false
   }
 ]
