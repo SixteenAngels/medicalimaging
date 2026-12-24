@@ -23,11 +23,34 @@ ALIASES={
 "tendon":"tendons_ligaments","ligament":"tendons_ligaments","skin of body":"skin","bone marrow":"bone_marrow",
 "lymph node":"lymph_nodes","spleen":"spleen","thymus":"thymus"}
 
-def crosswalk(anatomy,rows):
+def crosswalk(anatomy,rows,uberon_terms=()):
+    from collections import deque
+    nodes={}
+    for term in uberon_terms:
+        key=term.get("id",[""])[0]
+        if key.startswith("UBERON:") and "true" not in term.get("is_obsolete",[]):
+            nodes[key]=term
+
     regions={r for group in anatomy["groups"].values() for r in group}
     names={norm(r):r for r in regions}
     names.update({norm(k):v for k,v in ALIASES.items()})
     if not set(names.values())<=regions:raise ValueError("Unknown region")
+    def resolve(key):
+        queue=deque([(key,0)])
+        seen=set()
+        matches=set()
+        depth=None
+        while queue:
+            current,d=queue.popleft()
+            if current in seen or (depth is not None and d>depth):continue
+            seen.add(current)
+            term=nodes.get(current,{})
+            region=names.get(norm(term.get("name",[""])[0]))
+            if region:
+                matches.add(region);depth=d
+            else:
+                queue.extend((p.split()[0],d+1) for p in term.get("is_a",[]))
+        return sorted(matches)
     out=[]
     for row in rows:
         mapped=[];unresolved=[]
@@ -35,7 +58,11 @@ def crosswalk(anatomy,rows):
             region=names.get(norm(link.get("name") or ""))
             if region and link.get("resolved"):
                 mapped.append(dict(link,region=region))
-            else:unresolved.append(link)
+            else:
+                candidates=resolve(link["uberon_id"]) if link.get("resolved") else []
+                if candidates:
+                    mapped.extend(dict(link,region=r,method="uberon_ancestor_candidate") for r in candidates)
+                else:unresolved.append(link)
         out.append({"class_id":row["class_id"],"anatomical_regions":sorted({m["region"] for m in mapped}),
             "evidence":mapped,"unresolved_links":unresolved,"review_status":"pending","training_enabled":False})
     return out
@@ -44,7 +71,12 @@ if __name__=="__main__":
     import argparse
     p=argparse.ArgumentParser()
     for name in ("anatomy","links","output"):p.add_argument(name,type=Path)
+    p.add_argument("--uberon",type=Path)
     a=p.parse_args()
-    rows=crosswalk(json.loads(a.anatomy.read_text()),json.loads(a.links.read_text()))
+    from ontology.import_mondo import parse_obo
+    terms=[]
+    if a.uberon:
+        with a.uberon.open() as f:terms=list(parse_obo(f))
+    rows=crosswalk(json.loads(a.anatomy.read_text()),json.loads(a.links.read_text()),terms)
     with a.output.open("x") as f:json.dump(rows,f,indent=2)
     print("Direct crosswalk mapped concepts:",sum(bool(r["anatomical_regions"]) for r in rows))
