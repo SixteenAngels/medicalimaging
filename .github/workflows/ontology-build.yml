@@ -58,6 +58,10 @@ jobs:
         run: python -m ontology.resolve_indications build/ontology/disease-modality-rules.json ontology/imaging_indications.json build/ontology/imaging-indications.json
       - name: Validate Phase 4 protocol metadata
         run: python -m ontology.validate_phase4
+      - name: Build multimodal review registry
+        run: python -m ontology.modality_compatibility build/ontology/phase4-modalities.jsonl build/ontology/multimodal-candidates.jsonl
+      - name: Phase 4 regression tests
+        run: python -m unittest discover -s tests -p test_ontology_phase4.py -v
       - name: Phase 3 regression tests
         run: python -m unittest discover -s tests -p test_ontology_phase3.py -v
       - uses: actions/upload-artifact@v4
