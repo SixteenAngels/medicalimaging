@@ -7,6 +7,8 @@ from pathlib import Path
 def audit(anatomy, datasets):
     regions={r for group in anatomy["groups"].values() for r in group}
     coverage=defaultdict(list)
+    disease=defaultdict(list)
+    reviewed=defaultdict(list)
     unknown=[]
     seen=set()
     for row in datasets:
@@ -26,8 +28,18 @@ def audit(anatomy, datasets):
                 unknown.append({"dataset_id":key,"region":region})
             else:
                 coverage[region].append(key)
+                labels=[str(x).strip().lower() for x in row.get('labels',[])]
+                if row.get('disease_labelled') is not False and any(x not in ('','normal','healthy','abnormal','background','unknown','other') for x in labels) and row.get('task')!='anatomical_segmentation':
+                    disease[region].append(key)
+                    if all(row.get(k) is True for k in ('annotations_verified','license_reviewed','patient_split_verified','clinical_reviewed')):
+                        reviewed[region].append(key)
     return {"dataset_count":len(datasets),"candidate_region_count":len(coverage),
             "candidate_coverage":dict(sorted(coverage.items())),
+            "disease_candidate_region_count":len(disease),
+            "disease_candidate_coverage":dict(sorted(disease.items())),
+            "regions_without_disease_candidates":sorted(regions-disease.keys()),
+            "reviewed_disease_region_count":len(reviewed),
+            "reviewed_disease_coverage":dict(sorted(reviewed.items())),
             "regions_without_candidates":sorted(regions-coverage.keys()),
             "unresolved_region_assignments":unknown,
             "task_counts":dict(Counter(r.get("task","unknown") for r in datasets)),
