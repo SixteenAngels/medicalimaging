@@ -23,6 +23,22 @@ ALIASES={
 "tendon":"tendons_ligaments","ligament":"tendons_ligaments","skin of body":"skin","bone marrow":"bone_marrow",
 "lymph node":"lymph_nodes","spleen":"spleen","thymus":"thymus"}
 
+ALIASES.update({
+"ankle":"ankle","ankle joint":"ankle","forearm":"forearm","radius bone":"forearm","ulna":"forearm",
+"upper arm":"upper_arm","humerus":"upper_arm","shoulder":"shoulder_clavicle","clavicle":"shoulder_clavicle",
+"scapula":"shoulder_clavicle","shoulder joint":"shoulder_clavicle","thoracic vertebra":"thoracic_spine",
+"thoracic vertebral column":"thoracic_spine","sacrum":"sacrum_coccyx","coccyx":"sacrum_coccyx",
+"femoral artery":"peripheral_arteries","popliteal artery":"peripheral_arteries","brachial artery":"peripheral_arteries",
+"radial artery":"peripheral_arteries","ulnar artery":"peripheral_arteries","iliac artery":"peripheral_arteries",
+"cervical vertebra":"cervical_spine","lumbar vertebra":"lumbar_spine","hip joint":"pelvis_hip",
+"knee joint":"knee","elbow joint":"elbow","wrist joint":"wrist_hand","hand":"wrist_hand","foot":"foot_toes",
+"nasal cavity":"nose_sinuses","paranasal sinus":"nose_sinuses","oral cavity":"oral_dental",
+"tooth":"oral_dental","pharynx":"pharynx_larynx","larynx":"pharynx_larynx",
+"middle ear":"external_middle_ear","external ear":"external_middle_ear","inner ear":"inner_ear_temporal_bone",
+"salivary gland":"salivary_glands","peripheral nerve":"peripheral_nerves","cranial nerve":"cranial_nerves",
+"pulmonary artery":"pulmonary_vessels","pulmonary vein":"pulmonary_vessels","hair":"hair_nails","nail":"hair_nails"
+})
+
 def crosswalk(anatomy,rows,uberon_terms=()):
     from collections import deque
     nodes={}
