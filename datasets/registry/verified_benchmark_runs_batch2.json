@@ -1,0 +1,97 @@
+{
+  "source": "GitHub Actions clean audit logs",
+  "datasets": [
+    {
+      "dataset_id": "breastmnist",
+      "original": 780,
+      "retained": 778,
+      "removed": 2,
+      "run_id": 51769895717,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": false,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "dermamnist",
+      "original": 10015,
+      "retained": 10015,
+      "removed": 0,
+      "run_id": 51769895717,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": false,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "retinamnist",
+      "original": 1600,
+      "retained": 1600,
+      "removed": 0,
+      "run_id": 51769895717,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": false,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "pathmnist",
+      "original": 107180,
+      "retained": 107180,
+      "removed": 0,
+      "run_id": 51769895717,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": false,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "fracturemnist3d",
+      "original": 1370,
+      "retained": 1370,
+      "removed": 0,
+      "run_id": 51770188907,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": true,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "adrenalmnist3d",
+      "original": 1584,
+      "retained": 1584,
+      "removed": 0,
+      "run_id": 51770188907,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": true,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "nodulemnist3d",
+      "original": 1633,
+      "retained": 1633,
+      "removed": 0,
+      "run_id": 51770188907,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": true,
+      "patient_split_verified": false,
+      "training_enabled": false
+    },
+    {
+      "dataset_id": "vesselmnist3d",
+      "original": 1909,
+      "retained": 1908,
+      "removed": 1,
+      "run_id": 51770188907,
+      "exact_cross_split_duplicates": 0,
+      "export_verified": true,
+      "patient_split_verified": false,
+      "training_enabled": false
+    }
+  ],
+  "combined_with_prior": {
+    "original": 353356,
+    "retained": 350445
+  }
+}
