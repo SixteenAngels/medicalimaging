@@ -78,6 +78,8 @@ jobs:
         run: python -m unittest discover -s tests -p test_ontology_phase3.py -v
       - name: Generate research task candidates
         run: python -m ontology.research_task_candidates build/ontology/imaging-indications.json ontology/modalities.json build/ontology/research-task-candidates.json
+      - name: Independent Phase 4 acceptance
+        run: python -m ontology.phase4_acceptance build/ontology ontology
       - name: Phase 3 and 4 acceptance audit
         run: python -m ontology.phase34_acceptance build/ontology
       - uses: actions/upload-artifact@v4
