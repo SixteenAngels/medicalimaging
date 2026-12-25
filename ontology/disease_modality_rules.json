@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "review_status": "pending",
+  "rules": [
+    {
+      "name": "glioblastoma",
+      "modalities": [
+        "MRI",
+        "CT"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "ischemic stroke",
+      "modalities": [
+        "MRI",
+        "CT",
+        "ANGIO"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "intracerebral hemorrhage",
+      "modalities": [
+        "CT",
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pneumonia",
+      "modalities": [
+        "XR",
+        "CT"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pulmonary embolism",
+      "modalities": [
+        "CT",
+        "NM"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pneumothorax",
+      "modalities": [
+        "XR",
+        "US",
+        "CT"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "bronchiectasis",
+      "modalities": [
+        "CT"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "breast carcinoma",
+      "modalities": [
+        "MG",
+        "US",
+        "MRI",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "diabetic retinopathy",
+      "modalities": [
+        "FP",
+        "OCT",
+        "FA"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "glaucoma",
+      "modalities": [
+        "OCT",
+        "FP"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "melanoma",
+      "modalities": [
+        "DERM",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "nephrolithiasis",
+      "modalities": [
+        "CT",
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "cholelithiasis",
+      "modalities": [
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "acute appendicitis",
+      "modalities": [
+        "US",
+        "CT",
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "osteoporosis",
+      "modalities": [
+        "DXA"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "anterior cruciate ligament tear",
+      "modalities": [
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "colorectal carcinoma",
+      "modalities": [
+        "ENDO",
+        "CT",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "prostate carcinoma",
+      "modalities": [
+        "MRI",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "hepatocellular carcinoma",
+      "modalities": [
+        "CT",
+        "MRI",
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "aortic dissection",
+      "modalities": [
+        "CT",
+        "MRI",
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "deep vein thrombosis",
+      "modalities": [
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "cardiomyopathy",
+      "modalities": [
+        "US",
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "acute myeloid leukemia",
+      "modalities": [
+        "MIC",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "malaria",
+      "modalities": [
+        "MIC"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "endometriosis",
+      "modalities": [
+        "US",
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "ectopic pregnancy",
+      "modalities": [
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "thyroid nodule",
+      "modalities": [
+        "US"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pancreatic adenocarcinoma",
+      "modalities": [
+        "CT",
+        "MRI",
+        "HIST"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "multiple sclerosis",
+      "modalities": [
+        "MRI"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "osteomyelitis",
+      "modalities": [
+        "MRI",
+        "XR"
+      ],
+      "match": "exact_preferred_name",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    }
+  ]
+}
