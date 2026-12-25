@@ -48,8 +48,9 @@ jobs:
         run: |
           curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/hp.obo -o build/ontology/hp.obo
           curl --fail --location --retry 3 --max-time 300 https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/phenotype.hpoa -o build/ontology/phenotype.hpoa
-          sha256sum build/ontology/hp.obo build/ontology/phenotype.hpoa > build/ontology/hpo.sha256
-          python -m ontology.phenotype_anatomy build/ontology/mondo.obo build/ontology/hp.obo build/ontology/uberon.obo ontology/anatomy.json build/ontology/phenotype.hpoa build/ontology/phenotype-anatomy.jsonl
+          curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/hp.owl -o build/ontology/hp.owl
+          sha256sum build/ontology/hp.owl build/ontology/hp.obo build/ontology/phenotype.hpoa > build/ontology/hpo.sha256
+          python -m ontology.phenotype_anatomy build/ontology/mondo.obo build/ontology/hp.obo build/ontology/uberon.obo ontology/anatomy.json build/ontology/phenotype.hpoa build/ontology/phenotype-anatomy.jsonl --owl build/ontology/hp.owl
           python -m ontology.combine_phase3 build/ontology/phase3-review.jsonl build/ontology/lexical-anatomy.json build/ontology/phenotype-anatomy.jsonl build/ontology/phase3-combined.jsonl
           python -m ontology.finalize_phase3 build/ontology/phase3-combined.jsonl ontology/anatomy.json build/ontology/phase3-final.jsonl
       - name: Phase 4 modality candidates
