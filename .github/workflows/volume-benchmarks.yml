@@ -55,8 +55,22 @@ jobs:
           final=inspect(dest,n)
           assert all(s["cross_split_exact_duplicates"]==0 for s in final["splits"].values())
           (root/"clean-audit.json").write_text(json.dumps(final,indent=2))
+          from datasets.export_volume_npz import export
+          labels=[m["label"][str(i)] for i in range(n)]
+          export(dest,root/"prepared",labels)
+          import csv
+          with (root/"prepared/volume_manifest.csv").open() as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==sum(s["samples"] for s in final["splits"].values())
+          assert len(rows)==len(list((root/"prepared").rglob("*.npy")))
+          print("Exported volumes:",len(rows))
           print(json.dumps(final,indent=2))
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.dataset }}-prepared
+          path: build/volume/prepared/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.dataset }}-audit
