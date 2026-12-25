@@ -176,7 +176,13 @@
   },
   {
     "dataset_id": "mura",
-    "region": "wrist_hand",
+    "region": [
+      "elbow",
+      "forearm",
+      "upper_arm",
+      "shoulder_clavicle",
+      "wrist_hand"
+    ],
     "modality": "X-ray",
     "source_url": "https://stanfordmlgroup.github.io/competitions/mura/",
     "labels": [
@@ -195,7 +201,11 @@
   },
   {
     "dataset_id": "fracatlas",
-    "region": "trauma",
+    "region": [
+      "wrist_hand",
+      "pelvis_hip",
+      "shoulder_clavicle"
+    ],
     "modality": "X-ray",
     "source_url": "https://doi.org/10.6084/m9.figshare.22363012",
     "labels": [
@@ -2010,5 +2020,385 @@
     "training_enabled": false,
     "discovery_status": "unverified_lead",
     "disease_labelled": false
+  },
+  {
+    "dataset_id": "lera",
+    "region": [
+      "ankle",
+      "pelvis_hip",
+      "foot_toes",
+      "knee"
+    ],
+    "modality": "XR",
+    "source_url": "https://aimi.stanford.edu/datasets/lera-lower-extremity-radiographs",
+    "labels": [
+      "normal",
+      "abnormal"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "ddh_radiographs",
+    "region": [
+      "pelvis_hip"
+    ],
+    "modality": "XR",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [
+      "developmental dysplasia of the hip"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "knoap2020",
+    "region": [
+      "knee"
+    ],
+    "modality": "MRI/XR",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [
+      "knee osteoarthritis"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "knee_mri",
+    "region": [
+      "knee"
+    ],
+    "modality": "MRI",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "tn5000",
+    "region": [
+      "thyroid"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "thyroid nodule"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "tn_scui2020",
+    "region": [
+      "thyroid"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "thyroid nodule"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "kfgnet",
+    "region": [
+      "thyroid"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "rawus",
+    "region": [
+      "breast"
+    ],
+    "modality": "US",
+    "source_url": "https://doi.org/10.5281/zenodo.545928",
+    "labels": [
+      "benign",
+      "malignant"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "adrenal_acc_ki67",
+    "region": [
+      "adrenal"
+    ],
+    "modality": "CT",
+    "source_url": "https://github.com/openmedlab/Awesome-Medical-Dataset",
+    "labels": [
+      "adrenocortical carcinoma"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "bm_broncholc",
+    "region": [
+      "trachea_bronchi"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/openmedlab/Awesome-Medical-Dataset",
+    "labels": [
+      "airway lesion"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "care_liqa",
+    "region": [
+      "liver"
+    ],
+    "modality": "MRI",
+    "source_url": "https://github.com/openmedlab/Awesome-Medical-Dataset",
+    "labels": [
+      "liver fibrosis"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "flare2024_tumor",
+    "region": [
+      "whole_body_oncology"
+    ],
+    "modality": "CT",
+    "source_url": "https://github.com/openmedlab/Awesome-Medical-Dataset",
+    "labels": [
+      "tumor"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "dentex",
+    "region": [
+      "oral_dental"
+    ],
+    "modality": "XR",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "spinal_ai2024",
+    "region": [
+      "thoracic_spine",
+      "lumbar_spine"
+    ],
+    "modality": "XR",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [
+      "scoliosis"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "vertebrae_scoliosis_spondylolisthesis",
+    "region": [
+      "lumbar_spine"
+    ],
+    "modality": "XR",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [
+      "scoliosis",
+      "spondylolisthesis"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "rsna_abdominal_trauma",
+    "region": [
+      "trauma",
+      "liver",
+      "spleen",
+      "kidneys"
+    ],
+    "modality": "CT",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [
+      "abdominal injury"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "rsna_aneurysm2025",
+    "region": [
+      "cerebral_vessels"
+    ],
+    "modality": "CTA/MRA/MRI",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [
+      "intracranial aneurysm"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "osteosarcoma_tumor_assessment",
+    "region": [],
+    "modality": "histopathology",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52756935",
+    "labels": [
+      "osteosarcoma"
+    ],
+    "labels_complete": false,
+    "task": "pending verification",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
   }
 ]
