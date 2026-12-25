@@ -3889,5 +3889,53 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "isles24",
+    "region": [
+      "brain",
+      "cerebral_vessels"
+    ],
+    "modality": "CT/CTA/CTP/MRI",
+    "source_url": "https://zenodo.org/records/17598125",
+    "labels": [
+      "ischemic stroke",
+      "large vessel occlusion"
+    ],
+    "reported_cases": 149,
+    "annotation_format": "NIfTI lesion and occlusion masks",
+    "license": "CC BY-NC-SA 4.0 reported; review pending",
+    "discovery_status": "primary_metadata_reviewed",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "totalsegmentator_effusions",
+    "region": [
+      "pericardium",
+      "pleura"
+    ],
+    "modality": "CT",
+    "source_url": "https://app.medseg.ai/public-datasets/",
+    "labels": [
+      "pericardial effusion",
+      "pleural effusion"
+    ],
+    "reported_cases": 600,
+    "annotation_format": "segmentation masks reported",
+    "license": "CC BY 4.0 reported; primary release pending",
+    "discovery_status": "secondary_catalog_lead",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
