@@ -1,0 +1,42 @@
+name: High resolution pneumonia acquisition
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths: ['.github/workflows/pneumonia-high-resolution.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pillow
+      - name: Download official high resolution archive
+        run: |
+          mkdir -p build/pneumonia224
+          curl --fail --location --retry 2 --max-time 600 --max-filesize 500000000 'https://zenodo.org/records/10519652/files/pneumoniamnist_224.npz?download=1' -o build/pneumonia224/source.npz
+          echo 'd6a3c71de1b945ea11211b03746c1fe1  build/pneumonia224/source.npz' | md5sum -c
+          sha256sum build/pneumonia224/source.npz > build/pneumonia224/sha256.txt
+      - name: Inspect and quarantine
+        run: |
+          python -m datasets.inspect_npz build/pneumonia224/source.npz 2 > build/pneumonia224/audit.json
+          python -m datasets.deduplicate_npz build/pneumonia224/source.npz build/pneumonia224/clean.npz > build/pneumonia224/quarantine.json
+          python -m datasets.inspect_npz build/pneumonia224/clean.npz 2 > build/pneumonia224/clean-audit.json
+          python -c 'import json; r=json.load(open("build/pneumonia224/clean-audit.json")); assert all(x["cross_split_exact_duplicates"]==0 and x["image_shape"]==[224,224] for x in r["splits"].values())'
+          python -m datasets.export_npz build/pneumonia224/clean.npz build/pneumonia224/lungs '["normal","pneumonia"]'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pneumonia224-audit
+          path: |
+            build/pneumonia224/*.json
+            build/pneumonia224/*.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pneumonia224-folders
+          path: build/pneumonia224/lungs/
+          retention-days: 7
