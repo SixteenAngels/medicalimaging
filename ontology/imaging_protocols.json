@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "protocols": [
+    {
+      "id": "brain_mri",
+      "modality": "MRI",
+      "sequences": [
+        "T1",
+        "T2",
+        "FLAIR",
+        "DWI",
+        "ADC",
+        "SWI"
+      ],
+      "contrast": [
+        "noncontrast",
+        "contrast_context_dependent"
+      ],
+      "dimensions": [
+        "2D",
+        "3D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "ct_volume",
+      "modality": "CT",
+      "sequences": [],
+      "contrast": [
+        "noncontrast",
+        "contrast_context_dependent"
+      ],
+      "dimensions": [
+        "3D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "ct_angiography",
+      "modality": "CT",
+      "sequences": [],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "dimensions": [
+        "3D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "sonography",
+      "modality": "US",
+      "sequences": [
+        "B-mode",
+        "Doppler"
+      ],
+      "contrast": [
+        "noncontrast",
+        "contrast_context_dependent"
+      ],
+      "dimensions": [
+        "2D",
+        "temporal"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "cardiac_mri",
+      "modality": "MRI",
+      "sequences": [
+        "cine",
+        "T1",
+        "T2"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "dimensions": [
+        "temporal",
+        "3D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "radiograph",
+      "modality": "XR",
+      "sequences": [],
+      "contrast": [
+        "noncontrast"
+      ],
+      "dimensions": [
+        "2D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "whole_slide",
+      "modality": "HIST",
+      "sequences": [],
+      "contrast": [
+        "not_applicable"
+      ],
+      "dimensions": [
+        "2D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "retinal_oct",
+      "modality": "OCT",
+      "sequences": [],
+      "contrast": [
+        "noncontrast"
+      ],
+      "dimensions": [
+        "2D",
+        "3D"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    }
+  ],
+  "tasks": [
+    "single_label",
+    "multi_label",
+    "detection",
+    "segmentation",
+    "quantification",
+    "registration",
+    "temporal_analysis"
+  ],
+  "input_representations": [
+    "2D",
+    "2.5D",
+    "3D",
+    "temporal",
+    "whole_slide"
+  ]
+}
