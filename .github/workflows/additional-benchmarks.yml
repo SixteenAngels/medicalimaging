@@ -54,14 +54,33 @@ jobs:
           assert hashlib.md5(p.read_bytes()).hexdigest()==meta["MD5"]
           Path("build/benchmark/source-metadata.json").write_text(json.dumps(meta,indent=2))
           Path("build/benchmark/sha256.txt").write_text(hashlib.sha256(p.read_bytes()).hexdigest())
+          Path("build/benchmark/official-labels.json").write_text(json.dumps([meta["label"][str(i)] for i in range(len(labels))]))
           PY
           python -m datasets.inspect_npz build/benchmark/source.npz "$(python -c 'import json,os;print(len(json.loads(os.environ["LABELS"])))')" > build/benchmark/audit.json
           python -m datasets.deduplicate_npz build/benchmark/source.npz build/benchmark/clean.npz > build/benchmark/quarantine.json
           python -m datasets.inspect_npz build/benchmark/clean.npz "$(python -c 'import json,os;print(len(json.loads(os.environ["LABELS"])))')" | tee build/benchmark/clean-audit.json
           python -c 'import json; assert all(x["cross_split_exact_duplicates"]==0 for x in json.load(open("build/benchmark/clean-audit.json"))["splits"].values())'
+      - name: Export disease folders using official class order
+        run: |
+          python -m datasets.export_npz build/benchmark/clean.npz build/benchmark/prepared "$(python -c 'import json,re; print(json.dumps([re.sub(r"[^a-z0-9]+","_",x.lower()).strip("_") for x in json.load(open("build/benchmark/official-labels.json"))]))')"
+          python - <<'PY'
+          import csv,json
+          from pathlib import Path
+          root=Path("build/benchmark")
+          report=json.loads((root/"quarantine.json").read_text())["splits"]
+          p=root/"prepared/benchmark_manifest.csv"
+          with p.open() as f: rows=list(csv.DictReader(f))
+          indices={s:[i for i in range(v["original"]) if i not in set(v["quarantined"])] for s,v in report.items()}
+          assert len(rows)==sum(len(x) for x in indices.values())
+          for row in rows: row["original_source_index"]=indices[row["split"]][int(row["benchmark_index"])]
+          with p.open("w",newline="") as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+          PY
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.id }}-audit
+          name: ${{ matrix.id }}-prepared
+          retention-days: 7
           path: |
             build/benchmark/*.json
             build/benchmark/*.txt
+            build/benchmark/prepared/
