@@ -6,7 +6,8 @@ from ontology.uberon_crosswalk import crosswalk, ALIASES, norm
 import re
 from collections import Counter
 
-def build(mondo,hpo,uberon,anatomy,annotations):
+def build(mondo,hpo,uberon,anatomy,annotations,owl_links=None):
+    owl_links=owl_links or {}
     terms=list(parse_obo(uberon))
     names={t.get("id",[""])[0]:t.get("name",[""])[0] for t in terms}
     phenotypes=[]
@@ -20,7 +21,7 @@ def build(mondo,hpo,uberon,anatomy,annotations):
         name=norm(t.get("name",[""])[0])
         hits=[{"region":v,"matched_phrase":k,"method":"phenotype_name_candidate"} for pattern,v,k in patterns if pattern.search(name)]
         if hits:lexical[key]={"anatomical_regions":sorted({h["region"] for h in hits}),"evidence":hits}
-        links=[]
+        links=[{"relation":rel,"uberon_id":uid,"name":names.get(uid),"resolved":uid in names} for rel,uid in sorted(owl_links.get(key,set()))]
         for raw in t.get("relationship",[])+t.get("intersection_of",[]):
             p=raw.split()
             if len(p)>=2 and p[0] in ("RO:0000052","inheres_in","RO:0001025") and p[1].startswith("UBERON:"):
@@ -60,9 +61,12 @@ if __name__=="__main__":
     import argparse
     p=argparse.ArgumentParser()
     for n in ("mondo","hpo","uberon","anatomy","annotations","output"):p.add_argument(n,type=Path)
+    p.add_argument('--owl',type=Path)
     a=p.parse_args()
+    from ontology.hpo_owl_anatomy import extract
+    owl_links=extract(a.owl) if a.owl else {}
     count=0
     with a.mondo.open() as m,a.hpo.open() as h,a.uberon.open() as u,a.annotations.open() as ann,a.output.open("x") as out:
-        for row in build(m,h,u,json.loads(a.anatomy.read_text()),ann):
+        for row in build(m,h,u,json.loads(a.anatomy.read_text()),ann,owl_links):
             out.write(json.dumps(row)+"\n");count+=1
     print("Phenotype anatomy association candidates:",count)
