@@ -17,9 +17,11 @@ jobs:
           - id: chestmnist
             md5: 02c8a6516a18b556561a56cbdd36c4a8
             classes: 14
+            labels: '["atelectasis","cardiomegaly","effusion","infiltration","mass","nodule","pneumonia","pneumothorax","consolidation","edema","emphysema","fibrosis","pleural_thickening","hernia"]'
           - id: octmnist
             md5: c68d92d5b585d8d81f7112f81e2d0842
             classes: 4
+            labels: '["choroidal_neovascularization","diabetic_macular_edema","drusen","normal"]'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,6 +38,18 @@ jobs:
           python -m datasets.deduplicate_npz build/benchmarks/source.npz build/benchmarks/clean.npz > build/benchmarks/quarantine.json
           python -m datasets.inspect_npz build/benchmarks/clean.npz ${{ matrix.classes }} > build/benchmarks/clean-audit.json
           python -c 'import json; assert all(x["cross_split_exact_duplicates"]==0 for x in json.load(open("build/benchmarks/clean-audit.json"))["splits"].values())'
+      - name: Export cleaned images and manifest
+        env:
+          LABELS: ${{ matrix.labels }}
+        run: |
+          cat build/benchmarks/clean-audit.json
+          python -m datasets.export_npz build/benchmarks/clean.npz build/benchmarks/prepared "$LABELS"
+          python -c 'import csv,pathlib,json; p=pathlib.Path("build/benchmarks/prepared"); rows=list(csv.DictReader((p/"benchmark_manifest.csv").open())); audit=json.load(open("build/benchmarks/clean-audit.json")); assert len(rows)==sum(x["samples"] for x in audit["splits"].values())==len(list(p.rglob("*.png"))); print("Exported images:",len(rows))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}-prepared
+          path: build/benchmarks/prepared/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.id }}-audit
