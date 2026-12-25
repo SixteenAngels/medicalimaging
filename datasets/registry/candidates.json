@@ -3213,5 +3213,149 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "tcga_thym",
+    "region": "thymus",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_thym/",
+    "labels": [
+      "thymoma"
+    ],
+    "reported_cases": 124,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "tcga_tgct",
+    "region": "testes_scrotum",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_tgct/",
+    "labels": [
+      "testicular germ cell tumor"
+    ],
+    "reported_cases": 150,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "tcga_chol",
+    "region": "bile_ducts",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_chol/",
+    "labels": [
+      "cholangiocarcinoma"
+    ],
+    "reported_cases": 51,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "tcga_acc",
+    "region": "adrenal",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_acc/",
+    "labels": [
+      "adrenocortical carcinoma"
+    ],
+    "reported_cases": 92,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "tcga_pcpg",
+    "region": "adrenal",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_pcpg/",
+    "labels": [
+      "pheochromocytoma"
+    ],
+    "reported_cases": 179,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "tcga_dlbc",
+    "region": "lymph_nodes",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_dlbc/",
+    "labels": [
+      "diffuse large B-cell lymphoma"
+    ],
+    "reported_cases": 48,
+    "task": "cohort",
+    "annotation_format": "DICOM slide microscopy",
+    "license": "pending collection-specific review",
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified"
+  },
+  {
+    "dataset_id": "gbcu",
+    "region": "gallbladder",
+    "modality": "US",
+    "source_url": "https://gbc-iitd.github.io/data/gbcu",
+    "labels": [
+      "normal",
+      "benign",
+      "malignant"
+    ],
+    "reported_cases": 218,
+    "reported_images": 1255,
+    "task": "single_label",
+    "annotation_format": "pending verification",
+    "license": "pending review",
+    "labels_complete": true,
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "official_collection_metadata_verified",
+    "patient_split_reported": true
   }
 ]
