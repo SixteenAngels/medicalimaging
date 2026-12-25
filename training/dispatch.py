@@ -7,6 +7,10 @@ def train(config):
         from training.train_configured import train as run
     elif task=="segmentation":
         from training.train_segmentation import train as run
+    elif task in ("detection","instance_segmentation"):
+        from training.train_detection import train as run
+    elif task=="multimodal_classification":
+        from training.train_fusion import train as run
     else:
         raise ValueError("Training task not integrated; no fallback")
     return run(config)
