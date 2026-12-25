@@ -1,0 +1,19 @@
+name: Research API tests
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths: ['api/**','tests/test_api.py','requirements-api.txt','Dockerfile.api','.github/workflows/api-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-api.txt
+      - run: python -m unittest discover -s tests -p test_api.py
+      - run: docker build -f Dockerfile.api -t medical-research-api .
