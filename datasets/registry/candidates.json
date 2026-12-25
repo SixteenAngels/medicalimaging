@@ -1335,5 +1335,257 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "messidor",
+    "region": "retina",
+    "modality": "fundus photography",
+    "source_url": "https://www.adcis.net/en/third-party/messidor/",
+    "labels": [
+      "diabetic retinopathy"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "airogs",
+    "region": "optic_nerve",
+    "modality": "fundus photography",
+    "source_url": "https://airogs.grand-challenge.org/",
+    "labels": [
+      "glaucoma"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "brset",
+    "region": "retina",
+    "modality": "fundus photography",
+    "source_url": "https://physionet.org/content/brazilian-ophthalmological/",
+    "labels": [
+      "diabetic retinopathy"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "echonet_dynamic",
+    "region": "heart_myocardium",
+    "modality": "ultrasound",
+    "source_url": "https://echonet.github.io/dynamic/",
+    "labels": [
+      "left ventricular systolic dysfunction"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "scin",
+    "region": "skin",
+    "modality": "clinical photography",
+    "source_url": "https://github.com/google-research-datasets/scin",
+    "labels": [
+      "skin conditions"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "adrenalmnist3d",
+    "region": "adrenal",
+    "modality": "CT",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "adrenal mass"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "fracturemnist3d",
+    "region": "bone_marrow",
+    "modality": "CT",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "fracture"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "sipakmed",
+    "region": "cervix",
+    "modality": "microscopy",
+    "source_url": "https://www.cs.uoi.gr/~marina/sipakmed.html",
+    "labels": [
+      "cervical cytology abnormalities"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "oasis",
+    "region": "brain",
+    "modality": "MRI",
+    "source_url": "https://www.oasis-brains.org/",
+    "labels": [
+      "dementia"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "abide",
+    "region": "brain",
+    "modality": "MRI",
+    "source_url": "https://fcon_1000.projects.nitrc.org/indi/abide/",
+    "labels": [
+      "autism spectrum disorder"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "tn3k",
+    "region": "thyroid",
+    "modality": "ultrasound",
+    "source_url": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
+    "labels": [
+      "thyroid nodule"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "pediatric_cxr",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://data.mendeley.com/datasets/rscbjbr9sj/3",
+    "labels": [
+      "pneumonia"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "hnc_tcia",
+    "region": "pharynx_larynx",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/",
+    "labels": [
+      "head and neck carcinoma"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "inbreast",
+    "region": "breast",
+    "modality": "mammography",
+    "source_url": "https://medicalresearch.inescporto.pt/breastresearch/",
+    "labels": [
+      "breast lesion"
+    ],
+    "labels_complete": false,
+    "task": "unverified",
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
