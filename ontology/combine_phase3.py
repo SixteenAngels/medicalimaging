@@ -25,6 +25,7 @@ def combine(base,lexical,phenotypes):
         regions.update(union)
         yield dict(r,lexical_regions=sorted(l),phenotype_regions=sorted(p),
             candidate_regions=sorted(union),lexical_evidence=lex[key],phenotype_evidence=phen[key],
+            review_reasons=sorted((set(r.get("review_reasons",[]))-{"missing_anatomical_evidence"})|({"missing_anatomical_evidence"} if not union else set())),
             clinical_review="pending",training_enabled=False)
     if (set(lex)|set(phen))-seen:raise ValueError("Evidence for unknown concepts")
     print("Combined evidence audit:",json.dumps(dict(counts)))
