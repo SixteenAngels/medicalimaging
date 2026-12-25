@@ -42,6 +42,12 @@ jobs:
           python -m ontology.propose_systemic build/ontology/registry.jsonl build/ontology/systemic-proposals.json
           python -m ontology.phase3_review_queue build/ontology/merged-anatomy.jsonl build/ontology/systemic-proposals.json build/ontology/phase3-review.jsonl
           python -m ontology.propose_name_anatomy build/ontology/registry.jsonl build/ontology/lexical-anatomy.json
+      - name: Build phenotype anatomy candidates
+        run: |
+          curl --fail --location --retry 3 --max-time 300 https://purl.obolibrary.org/obo/hp.obo -o build/ontology/hp.obo
+          curl --fail --location --retry 3 --max-time 300 https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/phenotype.hpoa -o build/ontology/phenotype.hpoa
+          sha256sum build/ontology/hp.obo build/ontology/phenotype.hpoa > build/ontology/hpo.sha256
+          python -m ontology.phenotype_anatomy build/ontology/mondo.obo build/ontology/hp.obo build/ontology/uberon.obo ontology/anatomy.json build/ontology/phenotype.hpoa build/ontology/phenotype-anatomy.jsonl
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
