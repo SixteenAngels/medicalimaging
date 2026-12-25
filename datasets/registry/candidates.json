@@ -2678,5 +2678,234 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "tmed2",
+    "region": [
+      "heart_valves"
+    ],
+    "modality": "US",
+    "source_url": "https://tmed.cs.tufts.edu/",
+    "labels": [
+      "aortic stenosis"
+    ],
+    "task": "classification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "echocp",
+    "region": [
+      "heart_myocardium"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "patent foramen ovale"
+    ],
+    "task": "grading",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "abdominal_us_anomaly",
+    "region": [
+      "aorta",
+      "gallbladder",
+      "veins",
+      "kidneys",
+      "liver",
+      "ovaries",
+      "pancreas",
+      "spleen",
+      "bladder",
+      "prostate",
+      "uterus"
+    ],
+    "modality": "US",
+    "source_url": "https://www.nature.com/articles/s41597-026-08897-3",
+    "labels": [
+      "normal",
+      "abnormal"
+    ],
+    "task": "classification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "gist514",
+    "region": [
+      "stomach"
+    ],
+    "modality": "endoscopic ultrasound",
+    "source_url": "https://doi.org/10.1016/j.compbiomed.2022.106424",
+    "labels": [
+      "gastrointestinal stromal tumor",
+      "leiomyoma"
+    ],
+    "task": "detection",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "fatty_liver_us",
+    "region": [
+      "liver"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "hepatic steatosis"
+    ],
+    "task": "classification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "bmode_ceus_liver",
+    "region": [
+      "liver"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "focal liver mass"
+    ],
+    "task": "classification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "pu2756",
+    "region": [
+      "lungs"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "peripheral pulmonary tumor"
+    ],
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "aren0534",
+    "region": [
+      "kidneys",
+      "lungs"
+    ],
+    "modality": "multi",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "labels": [
+      "kidney tumor"
+    ],
+    "task": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "cmb_crc",
+    "region": [
+      "colon"
+    ],
+    "modality": "multi",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "labels": [
+      "colorectal cancer"
+    ],
+    "task": "classification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "m2_us",
+    "region": [],
+    "modality": "US",
+    "source_url": "https://research.aalto.fi/en/datasets/a-large-scale-multi-domain-and-multi-task-ultrasound-image-datase/",
+    "labels": [],
+    "task": "mixed",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "published_metadata_candidate",
+    "disease_labelled": null
   }
 ]
