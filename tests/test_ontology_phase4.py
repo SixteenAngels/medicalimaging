@@ -25,3 +25,12 @@ class Phase4Tests(unittest.TestCase):
         self.assertEqual(select_compatible([model],req),model)
         with self.assertRaises(ValueError):select_compatible([dict(model,research_enabled=False)],req)
         with self.assertRaises(ValueError):select_compatible([model,model],req)
+
+    def test_fusion(self):
+        from ontology.research_acquisition import fusion
+        a=dict(patient_id="p",encounter_id="e",split="train",modality_id="MRI",representation="3D")
+        b=dict(a,modality_id="CT")
+        self.assertEqual(fusion([a,b])["candidate_strategy"],"late_feature_fusion")
+        self.assertFalse(fusion([a,dict(b,patient_id="q")])["eligible"])
+        self.assertFalse(fusion([a,dict(b,split="test")])["eligible"])
+        self.assertFalse(fusion([a,b])["training_enabled"])
