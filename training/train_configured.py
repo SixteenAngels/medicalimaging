@@ -8,6 +8,7 @@ from datasets.manifest_dataset import ManifestDataset
 from models.backbones import build
 from models.volume_classifier import VolumeClassifier
 from training.fit import fit
+from training.readiness_gate import require_ready
 
 def main():
     p = argparse.ArgumentParser()
@@ -15,6 +16,7 @@ def main():
     a = p.parse_args()
     with open(a.config, encoding="utf-8") as f:
         c = json.load(f)
+    require_ready(c)
     ids, task, architecture = c["class_ids"], c["task"], c["architecture"]
     volume = architecture == "volume_cnn"
     torch.manual_seed(c.get("seed", 42))
