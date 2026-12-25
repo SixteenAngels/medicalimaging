@@ -1,0 +1,44 @@
+{
+  "source": "https://github.com/MedMNIST/MedMNIST/blob/main/medmnist/info.py",
+  "release": "https://zenodo.org/records/10519652",
+  "datasets": [
+    {
+      "id": "pneumoniamnist",
+      "samples": 5856,
+      "labels": [
+        "normal",
+        "pneumonia"
+      ],
+      "md5": "28209eda62fecd6e6a2d98b1501bb15f",
+      "url": "https://zenodo.org/records/10519652/files/pneumoniamnist.npz?download=1",
+      "license": "CC BY 4.0",
+      "max_bytes": 10000000
+    },
+    {
+      "id": "chestmnist",
+      "samples": 112120,
+      "labels": [
+        "atelectasis",
+        "cardiomegaly",
+        "effusion",
+        "infiltration",
+        "mass",
+        "nodule",
+        "pneumonia",
+        "pneumothorax",
+        "consolidation",
+        "edema",
+        "emphysema",
+        "fibrosis",
+        "pleural",
+        "hernia"
+      ],
+      "md5": "02c8a6516a18b556561a56cbdd36c4a8",
+      "url": "https://zenodo.org/records/10519652/files/chestmnist.npz?download=1",
+      "license": "CC BY 4.0",
+      "max_bytes": 100000000
+    }
+  ],
+  "patient_split_verified": false,
+  "training_enabled": false
+}
