@@ -1,0 +1,35 @@
+{
+  "training_enabled": false,
+  "patient_split_verified": false,
+  "datasets": [
+    {
+      "id": "pneumoniamnist",
+      "original": 5856,
+      "retained": 5838,
+      "run": 51769647746,
+      "artifact": "pneumonia-clean-folders"
+    },
+    {
+      "id": "chestmnist",
+      "original": 112120,
+      "retained": 112114,
+      "run": 51769806119,
+      "artifact": "chestmnist-prepared"
+    },
+    {
+      "id": "octmnist",
+      "original": 109309,
+      "retained": 106425,
+      "run": 51769806119,
+      "artifact": "octmnist-prepared"
+    },
+    {
+      "id": "pneumoniamnist_224",
+      "same_underlying_samples_as": "pneumoniamnist",
+      "run": 51769745811,
+      "artifact": "pneumonia224-folders"
+    }
+  ],
+  "artifact_retention_days": 7,
+  "clinical_reviewed": false
+}
