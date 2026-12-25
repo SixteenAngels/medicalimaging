@@ -1,0 +1,19 @@
+import unittest
+from ontology.modality_compatibility import compatible,multimodal
+from ontology.validate_phase4 import validate
+import json
+from pathlib import Path
+
+class Phase4Tests(unittest.TestCase):
+    def test_taxonomy(self):
+        root=Path(__file__).resolve().parents[1]/"ontology"
+        self.assertGreater(validate(json.loads((root/"modalities.json").read_text()),json.loads((root/"imaging_protocols.json").read_text()))["protocols"],0)
+    def test_compatibility(self):
+        row=dict(modality_id="MRI",representation="3D",task="segmentation",class_ids=["MONDO:1"])
+        self.assertTrue(compatible(row,row)["metadata_compatible"])
+        self.assertFalse(compatible(row,dict(row,modality_id="CT"))["metadata_compatible"])
+        self.assertFalse(compatible(row,row)["training_enabled"])
+    def test_multimodal(self):
+        rows=list(multimodal([{"class_id":"MONDO:1","modality_candidates":[{"modality_id":"CT"},{"modality_id":"MRI"}]}]))
+        self.assertIsNone(rows[0]["joint_acquisition_required"])
+        self.assertFalse(rows[0]["training_enabled"])
