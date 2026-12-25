@@ -23,9 +23,16 @@ jobs:
           echo '28209eda62fecd6e6a2d98b1501bb15f  build/benchmarks/pneumoniamnist.npz' | md5sum -c
           sha256sum build/benchmarks/pneumoniamnist.npz > build/benchmarks/sha256.txt
           python -m datasets.inspect_npz build/benchmarks/pneumoniamnist.npz 2 | tee build/benchmarks/pneumonia-audit.json
+      - name: Quarantine duplicate images and re-audit
+        run: |
+          python -m datasets.deduplicate_npz build/benchmarks/pneumoniamnist.npz build/benchmarks/pneumonia-clean.npz > build/benchmarks/quarantine.json
+          python -m datasets.inspect_npz build/benchmarks/pneumonia-clean.npz 2 | tee build/benchmarks/clean-audit.json
+          python -c 'import json; r=json.load(open("build/benchmarks/clean-audit.json")); assert all(s["cross_split_exact_duplicates"]==0 for s in r["splits"].values())'
       - uses: actions/upload-artifact@v4
         with:
           name: benchmark-audit
           path: |
             build/benchmarks/sha256.txt
             build/benchmarks/pneumonia-audit.json
+            build/benchmarks/quarantine.json
+            build/benchmarks/clean-audit.json
