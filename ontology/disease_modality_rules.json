@@ -332,6 +332,353 @@
       "review_status": "pending",
       "diagnostic_capability": "not_established",
       "training_enabled": false
+    },
+    {
+      "name": "hydrocephalus",
+      "modalities": [
+        "MRI",
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "meningioma",
+      "modalities": [
+        "MRI",
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pituitary adenoma",
+      "modalities": [
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "subarachnoid hemorrhage",
+      "modalities": [
+        "CT",
+        "ANGIO",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pulmonary fibrosis",
+      "modalities": [
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "lung carcinoma",
+      "modalities": [
+        "CT",
+        "PETCT",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pleural effusion",
+      "modalities": [
+        "XR",
+        "US",
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "emphysema",
+      "modalities": [
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "aortic aneurysm",
+      "modalities": [
+        "US",
+        "CT",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "pericardial effusion",
+      "modalities": [
+        "US",
+        "MRI",
+        "CT"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "myocardial infarction",
+      "modalities": [
+        "MRI",
+        "US",
+        "NM"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "cirrhosis",
+      "modalities": [
+        "US",
+        "CT",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "acute pancreatitis",
+      "modalities": [
+        "CT",
+        "MRI",
+        "US"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "renal cell carcinoma",
+      "modalities": [
+        "CT",
+        "MRI",
+        "US",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "hydronephrosis",
+      "modalities": [
+        "US",
+        "CT",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "ovarian carcinoma",
+      "modalities": [
+        "US",
+        "CT",
+        "MRI",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "uterine leiomyoma",
+      "modalities": [
+        "US",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "placenta previa",
+      "modalities": [
+        "US"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "rheumatoid arthritis",
+      "modalities": [
+        "XR",
+        "US",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "osteoarthritis",
+      "modalities": [
+        "XR",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "rotator cuff tear",
+      "modalities": [
+        "US",
+        "MRI"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "scoliosis",
+      "modalities": [
+        "XR"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "retinal detachment",
+      "modalities": [
+        "FP",
+        "OCT",
+        "US"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "macular degeneration",
+      "modalities": [
+        "OCT",
+        "FP",
+        "FA"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "basal cell carcinoma",
+      "modalities": [
+        "DERM",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "lymphoma",
+      "modalities": [
+        "CT",
+        "PETCT",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "multiple myeloma",
+      "modalities": [
+        "CT",
+        "MRI",
+        "PETCT",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "tuberculosis",
+      "modalities": [
+        "XR",
+        "CT",
+        "MIC"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "Crohn disease",
+      "modalities": [
+        "ENDO",
+        "MRI",
+        "CT",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
+    },
+    {
+      "name": "ulcerative colitis",
+      "modalities": [
+        "ENDO",
+        "HIST"
+      ],
+      "match": "exact_name_or_synonym",
+      "review_status": "pending",
+      "diagnostic_capability": "not_established",
+      "training_enabled": false
     }
   ]
 }
