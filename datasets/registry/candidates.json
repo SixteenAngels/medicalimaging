@@ -2907,5 +2907,231 @@
     "training_enabled": false,
     "discovery_status": "published_metadata_candidate",
     "disease_labelled": null
+  },
+  {
+    "dataset_id": "arcade",
+    "region": [
+      "coronary_arteries"
+    ],
+    "modality": "XR angiography",
+    "source_url": "https://zenodo.org/records/10390295",
+    "labels": [
+      "coronary artery stenosis"
+    ],
+    "task": "detection",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate",
+    "artifact_md5": "c5b1973ade06f7dff210f878161e1a76",
+    "reported_size": "451.6 MB"
+  },
+  {
+    "dataset_id": "asoca",
+    "region": [
+      "coronary_arteries"
+    ],
+    "modality": "CTA",
+    "source_url": "https://reshare.ukdataservice.ac.uk/855916/",
+    "labels": [
+      "coronary artery disease",
+      "normal"
+    ],
+    "task": "segmentation",
+    "license": "UK Data Service End User Licence",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate",
+    "access": "permission required",
+    "reported_cases": 40
+  },
+  {
+    "dataset_id": "tcga_esca",
+    "region": [
+      "esophagus"
+    ],
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-esca/",
+    "labels": [
+      "esophageal carcinoma"
+    ],
+    "task": "cohort",
+    "license": "CC BY 3.0",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate",
+    "reported_cases": 16,
+    "reported_images": 20593
+  },
+  {
+    "dataset_id": "aida_e_barrett",
+    "region": [
+      "esophagus"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/README.md",
+    "labels": [
+      "Barrett esophagus"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate"
+  },
+  {
+    "dataset_id": "aida_e_metaplasia",
+    "region": [
+      "stomach",
+      "colon"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/README.md",
+    "labels": [
+      "metaplasia",
+      "dysplasia"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate"
+  },
+  {
+    "dataset_id": "aida_ceci",
+    "region": [
+      "small_intestine"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/README.md",
+    "labels": [
+      "celiac disease"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate"
+  },
+  {
+    "dataset_id": "sun_seg",
+    "region": [
+      "colon"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/README.md",
+    "labels": [
+      "colonic polyp"
+    ],
+    "task": "segmentation",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate"
+  },
+  {
+    "dataset_id": "edd2020",
+    "region": [
+      "esophagus",
+      "colon",
+      "stomach"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/ETVP/medical-image-list/blob/master/chest-abdomen.rst",
+    "labels": [
+      "Barrett esophagus",
+      "dysplasia",
+      "cancer",
+      "polyp"
+    ],
+    "task": "detection",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate"
+  },
+  {
+    "dataset_id": "cystofluid_msbench",
+    "region": [
+      "retina"
+    ],
+    "modality": "OCT",
+    "source_url": "https://medsegbench.github.io/",
+    "labels": [
+      "cystoid macular edema"
+    ],
+    "task": "segmentation",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate",
+    "reported_images": 1006
+  },
+  {
+    "dataset_id": "endo_aid",
+    "region": [
+      "uterus"
+    ],
+    "modality": "histopathology",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [
+      "endometrial carcinoma"
+    ],
+    "task": "cohort",
+    "license": "CC BY-NC 4.0 reported",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_metadata_candidate",
+    "reported_images": 91
   }
 ]
