@@ -11,6 +11,8 @@ def build(architecture, class_ids, pretrained=False):
         "resnet50": (models.resnet50, models.ResNet50_Weights, "fc"),
         "densenet121": (models.densenet121, models.DenseNet121_Weights, "classifier"),
         "efficientnet_b0": (models.efficientnet_b0, models.EfficientNet_B0_Weights, "efficient"),
+        "swin_t": (models.swin_t, models.Swin_T_Weights, "head"),
+        "swin_s": (models.swin_s, models.Swin_S_Weights, "head"),
         "vit_b_16": (models.vit_b_16, models.ViT_B_16_Weights, "vit"),
     }
     if architecture not in specs:
