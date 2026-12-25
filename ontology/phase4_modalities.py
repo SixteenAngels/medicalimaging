@@ -4,7 +4,10 @@ from pathlib import Path
 from collections import Counter
 from ontology.propose_modalities import MODALITIES,OVERRIDES
 
-def build(anatomy,rows):
+def build(anatomy,rows,taxonomy=None):
+    taxonomy=taxonomy or json.loads(Path(__file__).with_name('modalities.json').read_text())
+    canonical={m['name']:m for m in taxonomy['modalities']}
+    if len(canonical)!=len(taxonomy['modalities']) or len({m['id'] for m in canonical.values()})!=len(canonical):raise ValueError('Duplicate modality')
     index={r:OVERRIDES.get(r,MODALITIES[g]) for g,rs in anatomy["groups"].items() for r in rs}
     counts=Counter()
     for row in rows:
@@ -13,8 +16,9 @@ def build(anatomy,rows):
             for region in row.get(field,[]):
                 if region not in index:raise ValueError("Unknown region")
                 for modality in index[region]:
+                    if modality not in canonical:raise ValueError("Unknown modality: "+modality)
                     evidence.setdefault((region,modality),set()).add(kind)
-        proposals=[{"region":r,"modality":m,"evidence_types":sorted(k),"purpose":"anatomical_imaging_candidate","diagnostic_capability":"not_established","review_status":"pending"} for (r,m),k in sorted(evidence.items())]
+        proposals=[{"region":r,"modality":m,"modality_id":canonical[m]["id"],"supported_dimensions":canonical[m]["dimensions"],"evidence_types":sorted(k),"purpose":"anatomical_imaging_candidate","diagnostic_capability":"not_established","review_status":"pending"} for (r,m),k in sorted(evidence.items())]
         counts["concepts"]+=1
         counts["with_candidates" if proposals else "without_candidates"]+=1
         counts["region_modality_pairs"]+=len(proposals)
