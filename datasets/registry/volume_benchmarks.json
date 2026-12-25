@@ -1,0 +1,43 @@
+{
+  "source": "https://medmnist.com/",
+  "review_status": "pending",
+  "training_enabled": false,
+  "candidates": [
+    {
+      "id": "organmnist3d",
+      "region": "multiple_abdominal_organs",
+      "task": "anatomical_classification",
+      "disease_labelled": false
+    },
+    {
+      "id": "nodulemnist3d",
+      "region": "lungs",
+      "task": "nodule_characterization",
+      "disease_labelled": "pending"
+    },
+    {
+      "id": "adrenalmnist3d",
+      "region": "adrenal",
+      "task": "mass_characterization",
+      "disease_labelled": "pending"
+    },
+    {
+      "id": "fracturemnist3d",
+      "region": "skeletal_system",
+      "task": "fracture_classification",
+      "disease_labelled": "pending"
+    },
+    {
+      "id": "vesselmnist3d",
+      "region": "cerebral_vessels",
+      "task": "aneurysm_characterization",
+      "disease_labelled": "pending"
+    },
+    {
+      "id": "synapsemnist3d",
+      "region": "brain",
+      "task": "synapse_classification",
+      "disease_labelled": false
+    }
+  ]
+}
