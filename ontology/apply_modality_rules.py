@@ -1,9 +1,12 @@
-"""Resolve curated research candidates by unique exact preferred disease name."""
+"""Resolve curated research candidates by unique preferred name or exact ontology synonym."""
 import json
 from collections import defaultdict,Counter
 from pathlib import Path
+from ontology.reconcile_seeds import reconcile
 
 def apply(records,rules,taxonomy):
+    records=list(records)
+    matches={r["name"]:r for r in reconcile(rules["rules"],records)}
     names=defaultdict(list)
     valid={m["id"] for m in taxonomy["modalities"]}
     for row in records:names[row["name"].strip().casefold()].append(row["class_id"])
@@ -13,7 +16,7 @@ def apply(records,rules,taxonomy):
         if name in seen:raise ValueError("Duplicate rule")
         seen.add(name)
         if not set(rule["modalities"])<=valid:raise ValueError("Unknown modality")
-        ids=names[name]
+        ids=matches[rule["name"]]["candidate_ontology_ids"]
         yield {"rule_name":rule["name"],"class_id":ids[0] if len(ids)==1 else None,"candidate_ids":ids,"match_status":"unique" if len(ids)==1 else "ambiguous" if ids else "unmatched","modality_ids":rule["modalities"],"review_status":"pending","training_enabled":False}
 
 if __name__=="__main__":
