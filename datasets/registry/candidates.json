@@ -1772,5 +1772,243 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "amos22",
+    "source_url": "https://amos22.grand-challenge.org/",
+    "region": [
+      "aorta",
+      "gallbladder",
+      "spleen",
+      "esophagus",
+      "duodenum"
+    ],
+    "modality": "CT/MRI",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "autopet",
+    "source_url": "https://autopet.grand-challenge.org/",
+    "region": [
+      "whole_body_oncology"
+    ],
+    "modality": "PET/CT",
+    "task": "segmentation",
+    "labels": [
+      "tumor lesions"
+    ],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "segthor",
+    "source_url": "https://competitions.codalab.org/competitions/21145",
+    "region": [
+      "aorta",
+      "esophagus",
+      "trachea_bronchi"
+    ],
+    "modality": "CT",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "spineweb",
+    "source_url": "https://spineweb.digitalimaginggroup.ca/",
+    "region": [
+      "thoracic_spine",
+      "sacrum_coccyx",
+      "spinal_cord"
+    ],
+    "modality": "MRI/CT",
+    "task": "unverified",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "isic",
+    "source_url": "https://www.isic-archive.com/",
+    "region": [
+      "skin"
+    ],
+    "modality": "dermoscopy",
+    "task": "classification",
+    "labels": [
+      "melanoma",
+      "basal cell carcinoma"
+    ],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": null
+  },
+  {
+    "dataset_id": "cataract101",
+    "source_url": "https://www.cataract101.com/",
+    "region": [
+      "cornea_lens"
+    ],
+    "modality": "surgical_video",
+    "task": "unverified",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "toothfairy",
+    "source_url": "https://toothfairy.grand-challenge.org/",
+    "region": [
+      "oral_dental",
+      "maxillofacial"
+    ],
+    "modality": "CBCT",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "aorta_ct",
+    "source_url": "https://aorta-seg24.grand-challenge.org/",
+    "region": [
+      "aorta"
+    ],
+    "modality": "CT",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "mmwhs",
+    "source_url": "https://zmiclab.github.io/zxh/0/mmwhs/",
+    "region": [
+      "aorta",
+      "heart_myocardium"
+    ],
+    "modality": "CT/MRI",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "spider",
+    "source_url": "https://spider.grand-challenge.org/",
+    "region": [
+      "lumbar_spine"
+    ],
+    "modality": "MRI",
+    "task": "segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
+  },
+  {
+    "dataset_id": "hanseg",
+    "source_url": "https://han-seg2023.grand-challenge.org/",
+    "region": [
+      "salivary_glands",
+      "oral_dental",
+      "brainstem",
+      "orbit"
+    ],
+    "modality": "CT/MRI",
+    "task": "anatomical_segmentation",
+    "labels": [],
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_lead",
+    "disease_labelled": false
   }
 ]
