@@ -125,6 +125,136 @@
       ],
       "review_status": "pending",
       "clinical_prescription": false
+    },
+    {
+      "id": "spine_mri",
+      "modality": "MRI",
+      "sequences": [
+        "T1",
+        "T2",
+        "STIR"
+      ],
+      "dimensions": [
+        "2D",
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "joint_mri",
+      "modality": "MRI",
+      "sequences": [
+        "T1",
+        "PD",
+        "T2"
+      ],
+      "dimensions": [
+        "2D",
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "abdominal_mri",
+      "modality": "MRI",
+      "sequences": [
+        "T1",
+        "T2",
+        "DWI"
+      ],
+      "dimensions": [
+        "2D",
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "chest_ct",
+      "modality": "CT",
+      "sequences": [],
+      "dimensions": [
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "abdominal_ct",
+      "modality": "CT",
+      "sequences": [],
+      "dimensions": [
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "breast_mri",
+      "modality": "MRI",
+      "sequences": [
+        "T1",
+        "T2",
+        "DWI"
+      ],
+      "dimensions": [
+        "3D"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "vascular_ultrasound",
+      "modality": "US",
+      "sequences": [
+        "B-mode",
+        "Doppler"
+      ],
+      "dimensions": [
+        "2D",
+        "temporal"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
+    },
+    {
+      "id": "obstetric_ultrasound",
+      "modality": "US",
+      "sequences": [
+        "B-mode"
+      ],
+      "dimensions": [
+        "2D",
+        "temporal"
+      ],
+      "contrast": [
+        "contrast_context_dependent"
+      ],
+      "review_status": "pending",
+      "clinical_prescription": false
     }
   ],
   "tasks": [
