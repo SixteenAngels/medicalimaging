@@ -3133,5 +3133,85 @@
     "training_enabled": false,
     "discovery_status": "source_metadata_candidate",
     "reported_images": 91
+  },
+  {
+    "dataset_id": "pituitary_ds006248",
+    "region": "pituitary",
+    "modality": "MRI",
+    "source_url": "https://github.com/OpenNeuroDatasets/ds006248",
+    "labels": [
+      "pituitary adenoma"
+    ],
+    "reported_cases": 50,
+    "license": "CC BY-NC 4.0 per README; metadata conflict requires review",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "pituitary_pandit",
+    "region": "pituitary",
+    "modality": "MRI",
+    "source_url": "https://doi.org/10.1038/s41597-024-04218-8",
+    "labels": [
+      "pituitary neuroendocrine tumor"
+    ],
+    "reported_cases": 136,
+    "license": "CC BY 4.0 reported",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "cptac_cm",
+    "region": "skin",
+    "modality": "CT/MRI/PET/histopathology",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+    "labels": [
+      "cutaneous melanoma"
+    ],
+    "reported_cases": null,
+    "license": "CC BY 4.0",
+    "task": "cohort",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "cmb_mel",
+    "region": "skin",
+    "modality": "CT/PET/US/MRI/histopathology",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "labels": [
+      "melanoma"
+    ],
+    "reported_cases": null,
+    "license": "CC BY 4.0 for open subsets; head imaging restricted",
+    "task": "cohort",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
   }
 ]
