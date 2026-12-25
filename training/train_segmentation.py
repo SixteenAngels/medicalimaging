@@ -7,8 +7,12 @@ from torch.utils.data import DataLoader
 from datasets.segmentation_dataset import SegmentationDataset
 from models.unet3d import UNet3D
 from training.fit_segmentation import fit
+from training.readiness_gate import require_ready
 
 def train(config):
+    if config.get("task") != "segmentation":
+        raise ValueError("Segmentation task required")
+    require_ready(config)
     ids=config["class_ids"]
     if len(ids)<2 or len(set(ids))!=len(ids):
         raise ValueError("Unique background and foreground class IDs required")
