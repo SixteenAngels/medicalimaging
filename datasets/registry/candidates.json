@@ -1446,7 +1446,7 @@
   },
   {
     "dataset_id": "fracturemnist3d",
-    "region": "bone_marrow",
+    "region": [],
     "modality": "CT",
     "source_url": "https://medmnist.com/",
     "labels": [
@@ -1460,7 +1460,8 @@
     "license_reviewed": false,
     "patient_split_verified": false,
     "clinical_reviewed": false,
-    "training_enabled": false
+    "training_enabled": false,
+    "region_review_note": "Skeletal site not verified; do not assign bone marrow."
   },
   {
     "dataset_id": "sipakmed",
@@ -1581,6 +1582,190 @@
     "labels_complete": false,
     "task": "unverified",
     "annotation_format": "pending verification",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "pneumoniamnist",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "pneumonia",
+      "normal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "chestmnist",
+    "region": "lungs",
+    "modality": "X-ray",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "atelectasis",
+      "cardiomegaly",
+      "effusion",
+      "infiltration",
+      "mass",
+      "nodule",
+      "pneumonia",
+      "pneumothorax",
+      "consolidation",
+      "edema",
+      "emphysema",
+      "fibrosis",
+      "pleural thickening",
+      "hernia"
+    ],
+    "labels_complete": false,
+    "task": "multi_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "octmnist",
+    "region": "retina",
+    "modality": "OCT",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "choroidal neovascularization",
+      "diabetic macular edema",
+      "drusen",
+      "normal"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "breastmnist",
+    "region": "breast",
+    "modality": "ultrasound",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "malignant",
+      "normal or benign"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "dermamnist",
+    "region": "skin",
+    "modality": "dermoscopy",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "basal cell carcinoma",
+      "melanoma",
+      "dermatofibroma",
+      "melanocytic nevi",
+      "vascular lesions"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "retinamnist",
+    "region": "retina",
+    "modality": "fundus photography",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "diabetic retinopathy"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "pathmnist",
+    "region": "colon",
+    "modality": "histopathology",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "nodulemnist3d",
+    "region": "lungs",
+    "modality": "CT",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "pulmonary nodule"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
+    "license": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
+  },
+  {
+    "dataset_id": "vesselmnist3d",
+    "region": "cerebral_vessels",
+    "modality": "MRA",
+    "source_url": "https://medmnist.com/",
+    "labels": [
+      "intracranial aneurysm"
+    ],
+    "labels_complete": false,
+    "task": "single_label",
+    "annotation_format": "NPZ",
     "license": "pending verification",
     "annotations_verified": false,
     "license_reviewed": false,
