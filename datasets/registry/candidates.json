@@ -3620,5 +3620,274 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "atrs_aaa",
+    "region": "aorta",
+    "modality": "CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/aaa/",
+    "labels": [
+      "abdominal aortic aneurysm"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "aorta_dissection",
+    "region": "aorta",
+    "modality": "CTA",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "labels": [
+      "aortic dissection"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "dvt_us",
+    "region": "veins",
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "deep vein thrombosis"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "dental_panoramic_caries",
+    "region": "oral_dental",
+    "modality": "XR",
+    "source_url": "https://github.com/aaekay/radiology-datasets",
+    "labels": [
+      "dental caries"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "dentex_pathology",
+    "region": "oral_dental",
+    "modality": "XR",
+    "source_url": "https://dentex.grand-challenge.org/",
+    "labels": [
+      "caries",
+      "deep caries",
+      "periapical lesion",
+      "impacted tooth"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "corneal_ulcer",
+    "region": "cornea_lens",
+    "modality": "slit lamp",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "labels": [
+      "corneal ulcer"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "cataract_fundus",
+    "region": "cornea_lens",
+    "modality": "fundus photography",
+    "source_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "labels": [
+      "cataract"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "tcga_sarc",
+    "region": "soft_tissues",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_sarc/",
+    "labels": [
+      "sarcoma"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "soft_tissue_sarcoma",
+    "region": "soft_tissues",
+    "modality": "MRI/PET/CT",
+    "source_url": "https://www.cancerimagingarchive.net/collection/soft-tissue-sarcoma/",
+    "labels": [
+      "soft tissue sarcoma"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "tcga_laml",
+    "region": "bone_marrow",
+    "modality": "histopathology",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/tcga_laml/",
+    "labels": [
+      "acute myeloid leukemia"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "bone_marrow_cytomorphology",
+    "region": "bone_marrow",
+    "modality": "microscopy",
+    "source_url": "https://doi.org/10.7937/TCIA.AXH3-T579",
+    "labels": [
+      "acute myeloid leukemia"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "placenta_accreta_us",
+    "region": "placenta",
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "placenta accreta spectrum"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "fetal_chd_us",
+    "region": "fetal_anatomy",
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "congenital heart disease"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
+  },
+  {
+    "dataset_id": "mrnet_acl",
+    "region": "tendons_ligaments",
+    "modality": "MRI",
+    "source_url": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+    "labels": [
+      "anterior cruciate ligament tear"
+    ],
+    "task": "pending verification",
+    "license": "pending verification",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "unverified_source_lead"
   }
 ]
