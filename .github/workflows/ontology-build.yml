@@ -53,6 +53,15 @@ jobs:
           python -m ontology.phenotype_anatomy build/ontology/mondo.obo build/ontology/hp.obo build/ontology/uberon.obo ontology/anatomy.json build/ontology/phenotype.hpoa build/ontology/phenotype-anatomy.jsonl --owl build/ontology/hp.owl
           python -m ontology.combine_phase3 build/ontology/phase3-review.jsonl build/ontology/lexical-anatomy.json build/ontology/phenotype-anatomy.jsonl build/ontology/phase3-combined.jsonl
           python -m ontology.finalize_phase3 build/ontology/phase3-combined.jsonl ontology/anatomy.json build/ontology/phase3-final.jsonl
+      - name: Independent Phase 3 acceptance
+        run: python -m ontology.phase3_acceptance build/ontology ontology/anatomy.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase3-acceptance
+          path: |
+            build/ontology/phase3-acceptance.json
+            build/ontology/phase3-unresolved.jsonl
+          retention-days: 30
       - name: Phase 4 modality candidates
         run: python -m ontology.phase4_modalities ontology/anatomy.json build/ontology/phase3-final.jsonl build/ontology/phase4-modalities.jsonl
       - name: Resolve disease-specific modality rules
