@@ -1,0 +1,44 @@
+name: Expanded benchmark acquisition
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths: ['.github/workflows/expanded-benchmarks.yml','datasets/export_npz.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: chestmnist
+            md5: 02c8a6516a18b556561a56cbdd36c4a8
+            classes: 14
+          - id: octmnist
+            md5: c68d92d5b585d8d81f7112f81e2d0842
+            classes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pillow
+      - name: Download and inspect
+        run: |
+          mkdir -p build/benchmarks
+          curl --fail --location --retry 2 --max-time 300 --max-filesize 200000000 'https://zenodo.org/records/10519652/files/${{ matrix.id }}.npz?download=1' -o build/benchmarks/source.npz
+          echo '${{ matrix.md5 }}  build/benchmarks/source.npz' | md5sum -c
+          sha256sum build/benchmarks/source.npz > build/benchmarks/sha256.txt
+          python -m datasets.inspect_npz build/benchmarks/source.npz ${{ matrix.classes }} > build/benchmarks/audit.json
+          python -m datasets.deduplicate_npz build/benchmarks/source.npz build/benchmarks/clean.npz > build/benchmarks/quarantine.json
+          python -m datasets.inspect_npz build/benchmarks/clean.npz ${{ matrix.classes }} > build/benchmarks/clean-audit.json
+          python -c 'import json; assert all(x["cross_split_exact_duplicates"]==0 for x in json.load(open("build/benchmarks/clean-audit.json"))["splits"].values())'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}-audit
+          path: |
+            build/benchmarks/*.json
+            build/benchmarks/*.txt
