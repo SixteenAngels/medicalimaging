@@ -1,0 +1,31 @@
+name: Public benchmark acquisition
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths: ['.github/workflows/benchmark-acquisition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Acquire public pneumonia benchmark
+        run: |
+          mkdir -p build/benchmarks
+          curl --fail --location --retry 2 --max-time 180 --max-filesize 10000000 'https://zenodo.org/records/10519652/files/pneumoniamnist.npz?download=1' -o build/benchmarks/pneumoniamnist.npz
+          echo '28209eda62fecd6e6a2d98b1501bb15f  build/benchmarks/pneumoniamnist.npz' | md5sum -c
+          sha256sum build/benchmarks/pneumoniamnist.npz > build/benchmarks/sha256.txt
+          python -m datasets.inspect_npz build/benchmarks/pneumoniamnist.npz 2 | tee build/benchmarks/pneumonia-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-audit
+          path: |
+            build/benchmarks/sha256.txt
+            build/benchmarks/pneumonia-audit.json
