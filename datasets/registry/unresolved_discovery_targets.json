@@ -1,0 +1,71 @@
+[
+  {
+    "lead_id": "duodenal_celiac_endoscopy",
+    "region": "duodenum",
+    "modality": "endoscopy",
+    "search_start_url": "https://www.celiacnet.com/",
+    "target_labels": [
+      "celiac disease"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  },
+  {
+    "lead_id": "sacral_chordoma",
+    "region": "sacrum_coccyx",
+    "modality": "MRI/CT",
+    "search_start_url": "https://www.cancerimagingarchive.net/",
+    "target_labels": [
+      "chordoma"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  },
+  {
+    "lead_id": "osteosarcoma_long_bones",
+    "region": [
+      "thigh_femur",
+      "tibia_fibula"
+    ],
+    "modality": "MRI/XR",
+    "search_start_url": "https://www.cancerimagingarchive.net/",
+    "target_labels": [
+      "osteosarcoma"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  },
+  {
+    "lead_id": "orbital_tumor_mri",
+    "region": "orbit",
+    "modality": "MRI",
+    "search_start_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "target_labels": [
+      "orbital tumor"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  },
+  {
+    "lead_id": "sinusitis_ct",
+    "region": "nose_sinuses",
+    "modality": "CT",
+    "search_start_url": "https://github.com/uni-medical/Project-Imaging-X",
+    "target_labels": [
+      "sinusitis"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  },
+  {
+    "lead_id": "salivary_gland_tumor",
+    "region": "salivary_glands",
+    "modality": "US/MRI",
+    "search_start_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "target_labels": [
+      "salivary gland tumor"
+    ],
+    "status": "unresolved_dataset_identity",
+    "training_enabled": false
+  }
+]
