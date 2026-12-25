@@ -49,6 +49,7 @@ jobs:
           sha256sum build/ontology/hp.obo build/ontology/phenotype.hpoa > build/ontology/hpo.sha256
           python -m ontology.phenotype_anatomy build/ontology/mondo.obo build/ontology/hp.obo build/ontology/uberon.obo ontology/anatomy.json build/ontology/phenotype.hpoa build/ontology/phenotype-anatomy.jsonl
           python -m ontology.combine_phase3 build/ontology/phase3-review.jsonl build/ontology/lexical-anatomy.json build/ontology/phenotype-anatomy.jsonl build/ontology/phase3-combined.jsonl
+          python -m ontology.finalize_phase3 build/ontology/phase3-combined.jsonl ontology/anatomy.json build/ontology/phase3-final.jsonl
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
