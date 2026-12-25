@@ -2,6 +2,7 @@
 import argparse
 import json
 import unicodedata
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -10,14 +11,17 @@ def normalize(value):
 
 def reconcile(seeds, concepts):
     index=defaultdict(set)
+    related=defaultdict(set)
     for row in concepts:
         index[normalize(row["name"])].add(row["class_id"])
         for synonym in row.get("synonym_raw",[]):
-            if synonym.startswith('"') and '"' in synonym[1:]:
-                index[normalize(synonym.split('"',2)[1])].add(row["class_id"])
+            match=re.match(r'^"((?:\\.|[^"\\])*)"\s+(EXACT|BROAD|NARROW|RELATED)\b',synonym)
+            if match:
+                name=normalize(re.sub(r'\\(["\\])',r'\1',match.group(1)))
+                (index if match.group(2)=="EXACT" else related)[name].add(row["class_id"])
     for seed in seeds:
         matches=sorted(index[normalize(seed["name"])])
-        yield {**seed,"candidate_ontology_ids":matches,"match_status":"unique" if len(matches)==1 else "ambiguous" if matches else "unmatched","review_status":"pending","training_enabled":False}
+        yield {**seed,"candidate_ontology_ids":matches,"nonexact_candidate_ids":sorted(related[normalize(seed["name"])]),"match_status":"unique" if len(matches)==1 else "ambiguous" if matches else "unmatched","review_status":"pending","training_enabled":False}
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
