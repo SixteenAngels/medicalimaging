@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/ontology-build.yml'
       - 'ontology/**'
+      - 'datasets/phase5_acceptance.py'
+      - 'datasets/registry/candidates.json'
       - 'tests/test_ontology*.py'
       - 'inference/model_router.py'
   workflow_dispatch:
@@ -84,6 +86,13 @@ jobs:
         run: python -m ontology.phase4_acceptance build/ontology ontology
       - name: Phase 3 and 4 acceptance audit
         run: python -m ontology.phase34_acceptance build/ontology
+      - name: Phase 5 disease dataset accounting
+        run: python -m datasets.phase5_acceptance build/ontology
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase5-acceptance
+          path: build/ontology/phase5-*
+          retention-days: 30
       - uses: actions/upload-artifact@v4
         with:
           name: mondo-registry
