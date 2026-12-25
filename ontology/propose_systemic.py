@@ -4,7 +4,7 @@ from pathlib import Path
 
 RULES={"multisystem":r"\b(multisystem|multi-system|multiple organ dysfunction|systemic inflammatory response)\b",
        "genetic_syndromes":r"\b(genetic syndrome|chromosomal syndrome|chromosome disorder)\b",
-       "trauma":r"\b(polytrauma|multiple trauma)\b",
+       "trauma":r"\b(polytrauma|multiple trauma|traumatic injury|traumatic brain injury|traumatic fracture|traumatic rupture|traumatic dislocation|traumatic amputation)\b",
        "treatment_complications":r"\b(iatrogenic|treatment-induced|postprocedural|post-procedural)\b",
        "whole_body_oncology":r"\b(cancer of unknown primary|metastatic cancer of unknown primary)\b"}
 
