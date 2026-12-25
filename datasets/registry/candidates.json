@@ -2400,5 +2400,283 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "ut_endomri",
+    "region": [
+      "ovaries",
+      "uterus"
+    ],
+    "modality": "MRI",
+    "source_url": "https://zenodo.org/records/15750762",
+    "labels": [
+      "endometriosis",
+      "endometrioma",
+      "ovarian cyst"
+    ],
+    "task": "segmentation",
+    "license": "noncommercial scientific research only",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
+  },
+  {
+    "dataset_id": "regensburg_appendicitis",
+    "region": [
+      "appendix"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "appendicitis"
+    ],
+    "task": "classification",
+    "license": "CC BY-NC 4.0 reported",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "eus_paf",
+    "region": [
+      "rectum_anus"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "perianal fistula",
+      "perianal abscess"
+    ],
+    "task": "classification",
+    "license": "CC BY-NC 4.0 reported",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "pcos_figshare",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "polycystic ovary syndrome"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "mmotu",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "ovarian tumor"
+    ],
+    "task": "classification_and_segmentation",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "pcosgen",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [
+      "polycystic ovary syndrome"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "ovarian_ultrasound",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "otoscopy2024",
+    "region": [
+      "external_middle_ear"
+    ],
+    "modality": "endoscopy",
+    "source_url": "https://github.com/ayasaad71/MedMamba",
+    "labels": [
+      "cholesteatoma",
+      "chronic suppurative otitis media",
+      "impacted cerumen",
+      "otomycosis",
+      "secretory otitis media",
+      "acute otitis media",
+      "tympanic membrane calcification",
+      "normal"
+    ],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "endo_us_benchmark",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "US",
+    "source_url": "https://www.nature.com/articles/s41597-026-08209-9",
+    "labels": [
+      "endometriosis"
+    ],
+    "task": "segmentation",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "atec23",
+    "region": [
+      "ovaries"
+    ],
+    "modality": "histopathology",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [
+      "ovarian cancer"
+    ],
+    "task": "treatment_response",
+    "license": "CC BY-NC 4.0 reported",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "cervix93",
+    "region": [
+      "cervix"
+    ],
+    "modality": "microscopy",
+    "source_url": "https://github.com/m-aryayi/Medical-Imaging-Datasets",
+    "labels": [],
+    "task": "classification_and_detection",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "abdomenatlas2",
+    "region": [
+      "whole_body_oncology"
+    ],
+    "modality": "CT",
+    "source_url": "https://github.com/JungOhLee/radiology-dataset-hub",
+    "labels": [
+      "tumor"
+    ],
+    "task": "segmentation",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
+  },
+  {
+    "dataset_id": "dermatologic_ultrasound",
+    "region": [
+      "skin"
+    ],
+    "modality": "US",
+    "source_url": "https://github.com/TIanCat/open-medical-ultrasound-datasets",
+    "labels": [],
+    "task": "classification",
+    "license": "pending",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "source_lead_pending_primary_verification"
   }
 ]
