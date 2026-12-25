@@ -10,12 +10,7 @@ from models.volume_classifier import VolumeClassifier
 from training.fit import fit
 from training.readiness_gate import require_ready
 
-def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("config")
-    a = p.parse_args()
-    with open(a.config, encoding="utf-8") as f:
-        c = json.load(f)
+def train(c):
     require_ready(c)
     ids, task, architecture = c["class_ids"], c["task"], c["architecture"]
     volume = architecture == "volume_cnn"
@@ -30,9 +25,13 @@ def main():
     for split in ("train","val"):
         ds = ManifestDataset(c["manifest"],c["root"],split,ids,task,transform,volume)
         loaders[split] = DataLoader(ds,batch_size=c.get("batch_size",8),shuffle=split=="train")
-    fit(model,loaders["train"],loaders["val"],ids,task,c["output"],
+    return fit(model,loaders["train"],loaders["val"],ids,task,c["output"],
         device=c.get("device","cpu"),epochs=c.get("epochs",30),patience=c.get("patience",5),
         lr=c.get("lr",1e-4),architecture=architecture)
 
 if __name__ == "__main__":
-    main()
+    p=argparse.ArgumentParser()
+    p.add_argument("config")
+    a=p.parse_args()
+    with open(a.config,encoding="utf-8") as f:
+        train(json.load(f))
