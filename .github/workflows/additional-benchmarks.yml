@@ -1,0 +1,67 @@
+name: Additional anatomical benchmarks
+on:
+  push:
+    branches: [feature/full-body-medical-imaging]
+    paths: ['.github/workflows/additional-benchmarks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: breastmnist
+            labels: '["malignant","normal_or_benign"]'
+          - id: retinamnist
+            labels: '["grade_0","grade_1","grade_2","grade_3","grade_4"]'
+          - id: pathmnist
+            labels: '["adipose","background","debris","lymphocytes","mucus","smooth_muscle","normal_colon_mucosa","cancer_associated_stroma","colorectal_adenocarcinoma_epithelium"]'
+          - id: dermamnist
+            labels: '["actinic_keratoses_and_intraepithelial_carcinoma","basal_cell_carcinoma","benign_keratosis","dermatofibroma","melanoma","melanocytic_nevi","vascular_lesions"]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pillow medmnist==3.0.2
+      - name: Verify official package metadata and acquire
+        env:
+          DATASET: ${{ matrix.id }}
+          LABELS: ${{ matrix.labels }}
+        run: |
+          mkdir -p build/benchmark
+          python - <<'PY'
+          import os,json,urllib.request,hashlib
+          from pathlib import Path
+          from medmnist import INFO
+          key=os.environ["DATASET"]
+          meta=INFO[key]
+          labels=json.loads(os.environ["LABELS"])
+          assert len(labels)==len(meta["label"])
+          url=meta["url"]
+          assert url.startswith("https://zenodo.org/")
+          p=Path("build/benchmark/source.npz")
+          with urllib.request.urlopen(url,timeout=90) as r,p.open("xb") as f:
+              size=0
+              while chunk:=r.read(1048576):
+                  size+=len(chunk)
+                  if size>300000000:raise ValueError("Size limit")
+                  f.write(chunk)
+          assert hashlib.md5(p.read_bytes()).hexdigest()==meta["MD5"]
+          Path("build/benchmark/source-metadata.json").write_text(json.dumps(meta,indent=2))
+          Path("build/benchmark/sha256.txt").write_text(hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          python -m datasets.inspect_npz build/benchmark/source.npz "$(python -c 'import json,os;print(len(json.loads(os.environ["LABELS"])))')" > build/benchmark/audit.json
+          python -m datasets.deduplicate_npz build/benchmark/source.npz build/benchmark/clean.npz > build/benchmark/quarantine.json
+          python -m datasets.inspect_npz build/benchmark/clean.npz "$(python -c 'import json,os;print(len(json.loads(os.environ["LABELS"])))')" | tee build/benchmark/clean-audit.json
+          python -c 'import json; assert all(x["cross_split_exact_duplicates"]==0 for x in json.load(open("build/benchmark/clean-audit.json"))["splits"].values())'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}-audit
+          path: |
+            build/benchmark/*.json
+            build/benchmark/*.txt
