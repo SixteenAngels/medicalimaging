@@ -1,0 +1,49 @@
+{
+  "training_enabled": false,
+  "review_status": "pending",
+  "datasets": [
+    {
+      "id": "msd_brain_tumour",
+      "source": "http://medicaldecathlon.com/",
+      "region": "brain",
+      "modality": "MRI",
+      "task": "segmentation"
+    },
+    {
+      "id": "msd_heart",
+      "source": "http://medicaldecathlon.com/",
+      "region": "heart_myocardium",
+      "modality": "MRI",
+      "task": "segmentation",
+      "disease_labelled": false
+    },
+    {
+      "id": "msd_liver",
+      "source": "http://medicaldecathlon.com/",
+      "region": "liver",
+      "modality": "CT",
+      "task": "segmentation"
+    },
+    {
+      "id": "msd_pancreas",
+      "source": "http://medicaldecathlon.com/",
+      "region": "pancreas",
+      "modality": "CT",
+      "task": "segmentation"
+    },
+    {
+      "id": "kits23",
+      "source": "https://github.com/neheller/kits23",
+      "region": "kidneys",
+      "modality": "CT",
+      "task": "segmentation"
+    },
+    {
+      "id": "acdc",
+      "source": "https://www.creatis.insa-lyon.fr/Challenge/acdc/",
+      "region": "heart_myocardium",
+      "modality": "MRI",
+      "task": "classification_and_segmentation"
+    }
+  ]
+}
