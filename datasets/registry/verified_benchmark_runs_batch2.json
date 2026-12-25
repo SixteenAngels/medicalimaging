@@ -47,9 +47,11 @@
       "removed": 0,
       "run_id": 51769895717,
       "exact_cross_split_duplicates": 0,
-      "export_verified": false,
+      "export_verified": true,
       "patient_split_verified": false,
-      "training_enabled": false
+      "training_enabled": false,
+      "export_run_id": 51772161677,
+      "export_artifact": "pathmnist-prepared"
     },
     {
       "dataset_id": "fracturemnist3d",
