@@ -3492,5 +3492,133 @@
     "clinical_reviewed": false,
     "training_enabled": false,
     "discovery_status": "secondary_catalog_lead"
+  },
+  {
+    "dataset_id": "vestibular_schwannoma_seg",
+    "region": [
+      "cranial_nerves",
+      "inner_ear_temporal_bone"
+    ],
+    "modality": "MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/",
+    "labels": [
+      "vestibular schwannoma"
+    ],
+    "reported_cases": 242,
+    "license": "CC BY 4.0",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed",
+    "reported_images": 48582,
+    "reported_size": "28.19 GB",
+    "overlap_warning": "CrossMoDA derived from this cohort; overlaps MC-RC"
+  },
+  {
+    "dataset_id": "vestibular_schwannoma_mc_rc",
+    "region": [
+      "cranial_nerves",
+      "inner_ear_temporal_bone"
+    ],
+    "modality": "MRI",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/vestibular_schwannoma_mc_rc/",
+    "labels": [
+      "vestibular schwannoma"
+    ],
+    "reported_cases": 160,
+    "license": "CC BY 4.0",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed",
+    "reported_volumes": 487,
+    "overlap_warning": "Reported 58 shared patients with SEG; verify identity before splitting"
+  },
+  {
+    "dataset_id": "ucsd_vs_longitudinal",
+    "region": [
+      "cranial_nerves",
+      "inner_ear_temporal_bone"
+    ],
+    "modality": "MRI",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ucsd-vs-longitudinal/",
+    "labels": [
+      "vestibular schwannoma"
+    ],
+    "reported_cases": 191,
+    "license": "CC BY 4.0 for listed annotations; image terms pending",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed",
+    "reported_timepoints": 570,
+    "reported_size": "40.01 GB"
+  },
+  {
+    "dataset_id": "paired_head_ct_mri",
+    "region": [
+      "pituitary",
+      "meninges",
+      "cranial_nerves",
+      "cerebral_vessels"
+    ],
+    "modality": "CT/MRI",
+    "source_url": "https://doi.org/10.5281/zenodo.17486320",
+    "labels": [
+      "pituitary tumor",
+      "meningioma",
+      "vestibular schwannoma",
+      "cerebrovascular disease"
+    ],
+    "reported_cases": null,
+    "license": "pending",
+    "task": "paired_image_synthesis",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed",
+    "disease_label_level": "patient cohort"
+  },
+  {
+    "dataset_id": "ct_lymph_nodes",
+    "region": [
+      "lymph_nodes",
+      "mediastinum"
+    ],
+    "modality": "CT",
+    "source_url": "https://portal.imaging.datacommons.cancer.gov/collections/",
+    "labels": [
+      "lymphadenopathy"
+    ],
+    "reported_cases": 176,
+    "license": "pending",
+    "task": "segmentation",
+    "labels_complete": false,
+    "annotation_format": "pending verification",
+    "annotations_verified": false,
+    "license_reviewed": false,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false,
+    "discovery_status": "primary_metadata_reviewed"
   }
 ]
