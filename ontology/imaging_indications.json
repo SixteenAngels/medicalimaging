@@ -130,6 +130,160 @@
       "role": "characterization",
       "context": "requires indication-specific clinical review",
       "review_status": "pending"
+    },
+    {
+      "disease": "hydrocephalus",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "meningioma",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "pituitary adenoma",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "pulmonary fibrosis",
+      "modality": "CT",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "lung carcinoma",
+      "modality": "PETCT",
+      "role": "staging",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "lung carcinoma",
+      "modality": "HIST",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "pleural effusion",
+      "modality": "US",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "aortic aneurysm",
+      "modality": "US",
+      "role": "monitoring",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "pericardial effusion",
+      "modality": "US",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "cirrhosis",
+      "modality": "US",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "renal cell carcinoma",
+      "modality": "CT",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "hydronephrosis",
+      "modality": "US",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "ovarian carcinoma",
+      "modality": "US",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "uterine leiomyoma",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "placenta previa",
+      "modality": "US",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "rotator cuff tear",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "scoliosis",
+      "modality": "XR",
+      "role": "quantification",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "macular degeneration",
+      "modality": "OCT",
+      "role": "monitoring",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "basal cell carcinoma",
+      "modality": "HIST",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "lymphoma",
+      "modality": "PETCT",
+      "role": "staging",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "Crohn disease",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "ulcerative colitis",
+      "modality": "ENDO",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
     }
   ]
 }
