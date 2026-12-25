@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "identifier_system": "project-local; not DICOM modality codes",
+  "modalities": [
+    {
+      "id": "XR",
+      "name": "X-ray",
+      "energy": "ionizing",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "CT",
+      "name": "CT",
+      "energy": "ionizing",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "MRI",
+      "name": "MRI",
+      "energy": "nonionizing",
+      "dimensions": [
+        "2D",
+        "3D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "US",
+      "name": "ultrasound",
+      "energy": "nonionizing",
+      "dimensions": [
+        "2D",
+        "3D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "PET",
+      "name": "PET",
+      "energy": "ionizing",
+      "dimensions": [
+        "3D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "NM",
+      "name": "scintigraphy",
+      "energy": "ionizing",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "MG",
+      "name": "mammography",
+      "energy": "ionizing",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "OCT",
+      "name": "OCT",
+      "energy": "optical",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "FP",
+      "name": "fundus photography",
+      "energy": "optical",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "FA",
+      "name": "fluorescein angiography",
+      "energy": "optical",
+      "dimensions": [
+        "2D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "SL",
+      "name": "slit lamp photography",
+      "energy": "optical",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "ASOCT",
+      "name": "anterior segment OCT",
+      "energy": "optical",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "CP",
+      "name": "clinical photography",
+      "energy": "optical",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "DERM",
+      "name": "dermoscopy",
+      "energy": "optical",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "HIST",
+      "name": "histopathology",
+      "energy": "optical",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "MIC",
+      "name": "microscopy",
+      "energy": "optical",
+      "dimensions": [
+        "2D",
+        "3D"
+      ]
+    },
+    {
+      "id": "ENDO",
+      "name": "endoscopy",
+      "energy": "optical",
+      "dimensions": [
+        "2D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "ANGIO",
+      "name": "angiography",
+      "energy": "technique_dependent",
+      "dimensions": [
+        "2D",
+        "3D",
+        "temporal"
+      ]
+    },
+    {
+      "id": "CBCT",
+      "name": "cone beam CT",
+      "energy": "ionizing",
+      "dimensions": [
+        "3D"
+      ]
+    },
+    {
+      "id": "DXA",
+      "name": "DXA",
+      "energy": "ionizing",
+      "dimensions": [
+        "2D"
+      ]
+    },
+    {
+      "id": "SPECT",
+      "name": "SPECT",
+      "energy": "ionizing",
+      "dimensions": [
+        "3D"
+      ]
+    },
+    {
+      "id": "PETCT",
+      "name": "PET/CT",
+      "energy": "ionizing",
+      "dimensions": [
+        "3D"
+      ]
+    },
+    {
+      "id": "PETMR",
+      "name": "PET/MRI",
+      "energy": "ionizing",
+      "dimensions": [
+        "3D"
+      ]
+    }
+  ]
+}
