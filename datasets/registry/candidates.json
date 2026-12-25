@@ -3937,5 +3937,26 @@
     "patient_split_verified": false,
     "clinical_reviewed": false,
     "training_enabled": false
+  },
+  {
+    "dataset_id": "celiac_duodenum_v2",
+    "region": "duodenum",
+    "modality": "endoscopy",
+    "source_url": "https://data.mendeley.com/datasets/t278gdxwzc/2",
+    "labels": [
+      "normal",
+      "celiac disease",
+      "doubtful"
+    ],
+    "task": "single_label",
+    "annotation_format": "image categories; archive inspection pending",
+    "license": "CC BY 4.0",
+    "reported_samples": 192,
+    "labels_complete": false,
+    "annotations_verified": false,
+    "license_reviewed": true,
+    "patient_split_verified": false,
+    "clinical_reviewed": false,
+    "training_enabled": false
   }
 ]
