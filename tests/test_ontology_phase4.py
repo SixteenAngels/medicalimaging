@@ -17,3 +17,11 @@ class Phase4Tests(unittest.TestCase):
         rows=list(multimodal([{"class_id":"MONDO:1","modality_candidates":[{"modality_id":"CT"},{"modality_id":"MRI"}]}]))
         self.assertIsNone(rows[0]["joint_acquisition_required"])
         self.assertFalse(rows[0]["training_enabled"])
+
+    def test_router(self):
+        from inference.model_router import select_compatible
+        req=dict(region="brain",modality_id="MRI",representation="3D",task="segmentation",class_ids=["MONDO:1"])
+        model=dict(req,research_enabled=True,checkpoint="example.pt",architecture="unet3d")
+        self.assertEqual(select_compatible([model],req),model)
+        with self.assertRaises(ValueError):select_compatible([dict(model,research_enabled=False)],req)
+        with self.assertRaises(ValueError):select_compatible([model,model],req)
