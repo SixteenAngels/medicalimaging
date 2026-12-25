@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "roles": [
+    "screening",
+    "initial_evaluation",
+    "characterization",
+    "complementary",
+    "confirmation",
+    "staging",
+    "quantification",
+    "monitoring",
+    "procedure_guidance"
+  ],
+  "entries": [
+    {
+      "disease": "glioblastoma",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "glioblastoma",
+      "modality": "CT",
+      "role": "complementary",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "diabetic retinopathy",
+      "modality": "FP",
+      "role": "screening",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "diabetic retinopathy",
+      "modality": "OCT",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "diabetic retinopathy",
+      "modality": "FA",
+      "role": "complementary",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "osteoporosis",
+      "modality": "DXA",
+      "role": "quantification",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "melanoma",
+      "modality": "DERM",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "melanoma",
+      "modality": "HIST",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "deep vein thrombosis",
+      "modality": "US",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "cholelithiasis",
+      "modality": "US",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "colorectal carcinoma",
+      "modality": "ENDO",
+      "role": "initial_evaluation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "colorectal carcinoma",
+      "modality": "HIST",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "colorectal carcinoma",
+      "modality": "CT",
+      "role": "staging",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "prostate carcinoma",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "prostate carcinoma",
+      "modality": "HIST",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "malaria",
+      "modality": "MIC",
+      "role": "confirmation",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    },
+    {
+      "disease": "anterior cruciate ligament tear",
+      "modality": "MRI",
+      "role": "characterization",
+      "context": "requires indication-specific clinical review",
+      "review_status": "pending"
+    }
+  ]
+}
