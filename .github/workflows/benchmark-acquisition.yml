@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install numpy
+      - run: pip install numpy pillow
       - name: Acquire public pneumonia benchmark
         run: |
           mkdir -p build/benchmarks
@@ -28,6 +28,15 @@ jobs:
           python -m datasets.deduplicate_npz build/benchmarks/pneumoniamnist.npz build/benchmarks/pneumonia-clean.npz > build/benchmarks/quarantine.json
           python -m datasets.inspect_npz build/benchmarks/pneumonia-clean.npz 2 | tee build/benchmarks/clean-audit.json
           python -c 'import json; r=json.load(open("build/benchmarks/clean-audit.json")); assert all(s["cross_split_exact_duplicates"]==0 for s in r["splits"].values())'
+      - name: Export cleaned pneumonia folders
+        run: |
+          python -m datasets.export_npz build/benchmarks/pneumonia-clean.npz build/benchmarks/lungs '["normal","pneumonia"]'
+          python -c 'import csv,pathlib; p=pathlib.Path("build/benchmarks/lungs"); rows=list(csv.DictReader((p/"benchmark_manifest.csv").open())); assert len(rows)==len(list(p.rglob("*.png"))); assert all((p/r["image_path"]).is_file() for r in rows); print("Exported images:",len(rows))'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pneumonia-clean-folders
+          path: build/benchmarks/lungs/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: benchmark-audit
